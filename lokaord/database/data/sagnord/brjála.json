@@ -1,0 +1,146 @@
+{
+	"orð": "brjála",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "brjál",
+			"samsetning": "stofn",
+			"kennistrengur": "no-brjál-hk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-þátíðar"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "brjála",
+		"sagnbót": "brjálað",
+		"boðháttur": {
+			"stýfður": "brjála",
+			"et": "brjálaðu",
+			"ft": "brjálið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["brjála", "brjálar", "brjálar"],
+					"ft": ["brjálum", "brjálið", "brjála"]
+				},
+				"þátíð": {
+					"et": ["brjálaði", "brjálaðir", "brjálaði"],
+					"ft": ["brjáluðum", "brjáluðuð", "brjáluðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["brjáli", "brjálir", "brjáli"],
+					"ft": ["brjálum", "brjálið", "brjáli"]
+				},
+				"þátíð": {
+					"et": ["brjálaði", "brjálaðir", "brjálaði"],
+					"ft": ["brjáluðum", "brjáluðuð", "brjáluðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "brjálarðu",
+					"ft": "brjáliði"
+				},
+				"þátíð": {
+					"et": "brjálaðirðu",
+					"ft": "brjáluðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "brjálirðu",
+					"ft": "brjáliði"
+				},
+				"þátíð": {
+					"et": "brjálaðirðu",
+					"ft": "brjáluðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "brjálast",
+		"sagnbót": "brjálast",
+		"boðháttur": {
+			"et": "brjálastu",
+			"ft": "brjálist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["brjálast", "brjálast", "brjálast"],
+					"ft": ["brjálumst", "brjálist", "brjálast"]
+				},
+				"þátíð": {
+					"et": ["brjálaðist", "brjálaðist", "brjálaðist"],
+					"ft": ["brjáluðumst", "brjáluðust", "brjáluðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["brjálist", "brjálist", "brjálist"],
+					"ft": ["brjálumst", "brjálist", "brjálist"]
+				},
+				"þátíð": {
+					"et": ["brjálaðist", "brjálaðist", "brjálaðist"],
+					"ft": ["brjáluðumst", "brjáluðust", "brjáluðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "brjálastu"
+				},
+				"þátíð": {
+					"et": "brjálaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "brjálistu"
+				},
+				"þátíð": {
+					"et": "brjálaðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["brjálaður", "brjálaðan", "brjáluðum", "brjálaðs"],
+					"kvk": ["brjáluð", "brjálaða", "brjálaðri", "brjálaðrar"],
+					"hk": ["brjálað", "brjálað", "brjáluðu", "brjálaðs"]
+				},
+				"ft": {
+					"kk": ["brjálaðir", "brjálaða", "brjáluðum", "brjálaðra"],
+					"kvk": ["brjálaðar", "brjálaðar", "brjáluðum", "brjálaðra"],
+					"hk": ["brjáluð", "brjáluð", "brjáluðum", "brjálaðra"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["brjálaði", "brjálaða", "brjálaða", "brjálaða"],
+					"kvk": ["brjálaða", "brjáluðu", "brjáluðu", "brjáluðu"],
+					"hk": ["brjálaða", "brjálaða", "brjálaða", "brjálaða"]
+				},
+				"ft": {
+					"kk": ["brjáluðu", "brjáluðu", "brjáluðu", "brjáluðu"],
+					"kvk": ["brjáluðu", "brjáluðu", "brjáluðu", "brjáluðu"],
+					"hk": ["brjáluðu", "brjáluðu", "brjáluðu", "brjáluðu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-brjála",
+	"hash": "b1ca3aacb9796770454f495f04a9f5fc96d5ff777faf943e64c8a3c64f27cef7"
+}
