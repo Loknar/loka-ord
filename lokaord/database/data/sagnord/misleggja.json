@@ -1,0 +1,157 @@
+{
+	"orð": "misleggja",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "mis",
+			"samsetning": "stofn",
+			"kennistrengur": "smáo.ao-mis"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-leggja"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "misleggja",
+		"sagnbót": "mislagt",
+		"boðháttur": {
+			"stýfður": "mislegg",
+			"et": "misleggðu",
+			"ft": "misleggið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["mislegg", "misleggur", "misleggur"],
+					"ft": ["misleggjum", "misleggið", "misleggja"]
+				},
+				"þátíð": {
+					"et": ["mislagði", "mislagðir", "mislagði"],
+					"ft": ["mislögðum", "mislögðuð", "mislögðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["misleggi", "misleggir", "misleggi"],
+					"ft": ["misleggjum", "misleggið", "misleggi"]
+				},
+				"þátíð": {
+					"et": ["mislegði", "mislegðir", "mislegði"],
+					"ft": ["mislegðum", "mislegðuð", "mislegðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "misleggurðu",
+					"ft": "misleggiði"
+				},
+				"þátíð": {
+					"et": "mislagðirðu",
+					"ft": "mislögðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "misleggirðu",
+					"ft": "misleggiði"
+				},
+				"þátíð": {
+					"et": "misleggðirðu",
+					"ft": "misleggðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "misleggjast",
+		"sagnbót": "mislagst",
+		"boðháttur": {
+			"et": "misleggstu",
+			"ft": "misleggist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["misleggst", "misleggst", "misleggst"],
+					"ft": ["misleggjumst", "misleggist", "misleggjast"]
+				},
+				"þátíð": {
+					"et": ["mislagðist", "mislagðist", "mislagðist"],
+					"ft": ["mislögðumst", "mislögðust", "mislögðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["misleggist", "misleggist", "misleggist"],
+					"ft": ["misleggjumst", "misleggist", "misleggist"]
+				},
+				"þátíð": {
+					"et": ["mislegðist", "mislegðist", "mislegðist"],
+					"ft": ["mislegðumst", "mislegðust", "mislegðust"]
+				}
+			}
+		},
+		"ópersónuleg": {
+			"frumlag": "þágufałl",
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["misleggst", "misleggst", "misleggst"],
+					"ft": ["misleggst", "misleggst", "misleggst"]
+				},
+				"þátíð": {
+					"et": ["mislagðist", "mislagðist", "mislagðist"],
+					"ft": ["mislagðist", "mislagðist", "mislagðist"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["misleggist", "misleggist", "misleggist"],
+					"ft": ["misleggist", "misleggist", "misleggist"]
+				},
+				"þátíð": {
+					"et": ["mislegðist", "mislegðist", "mislegðist"],
+					"ft": ["mislegðist", "mislegðist", "mislegðist"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "misleggstu"
+				},
+				"þátíð": {
+					"et": "mislagðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "misleggistu"
+				},
+				"þátíð": {
+					"et": "mislegðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["mislagður", "mislagðan", "mislögðum", "mislagðs"],
+					"kvk": ["mislögð", "mislagða", "mislagðri", "mislagðrar"],
+					"hk": ["mislagt", "mislagt", "mislögðu", "mislagðs"]
+				},
+				"ft": {
+					"kk": ["mislagðir", "mislagða", "mislögðum", "mislagðra"],
+					"kvk": ["mislagðar", "mislagðar", "mislögðum", "mislagðra"],
+					"hk": ["mislögð", "mislögð", "mislögðum", "mislagðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-misleggja",
+	"hash": "038d2d2af8b4080574bfbcf590b6989ac4d8451ad0e0da8bb33c115ce850065b"
+}

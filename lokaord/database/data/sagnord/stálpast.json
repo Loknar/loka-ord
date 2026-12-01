@@ -1,0 +1,65 @@
+{
+	"orð": "stálpast",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "stálp",
+			"samsetning": "stofn",
+			"kennistrengur": "no-stálp-hk"
+		},
+		{
+			"beygingar": ["miðmynd"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"miðmynd": {
+		"nafnháttur": "stálpast",
+		"sagnbót": "stálpast",
+		"boðháttur": {
+			"et": "stálpastu",
+			"ft": "stálpist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["stálpast", "stálpast", "stálpast"],
+					"ft": ["stálpumst", "stálpist", "stálpast"]
+				},
+				"þátíð": {
+					"et": ["stálpaðist", "stálpaðist", "stálpaðist"],
+					"ft": ["stálpuðumst", "stálpuðust", "stálpuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["stálpist", "stálpist", "stálpist"],
+					"ft": ["stálpumst", "stálpist", "stálpist"]
+				},
+				"þátíð": {
+					"et": ["stálpaðist", "stálpaðist", "stálpaðist"],
+					"ft": ["stálpuðumst", "stálpuðust", "stálpuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "stálpastu"
+				},
+				"þátíð": {
+					"et": "stálpaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "stálpistu"
+				},
+				"þátíð": {
+					"et": "stálpaðistu"
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-stálpast",
+	"hash": "d8a8b693ada5f042eef43107ea3059b5c59b47aa118f663a754266a213e5613d"
+}
