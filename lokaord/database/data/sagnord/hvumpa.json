@@ -1,0 +1,87 @@
+{
+	"orð": "hvumpa",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "hvump",
+			"samsetning": "stofn",
+			"kennistrengur": "lo-hvumpa"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "hvumpa",
+		"sagnbót": "hvumpað",
+		"boðháttur": {
+			"stýfður": "hvumpa",
+			"et": "hvumpaðu",
+			"ft": "hvumpið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["hvumpa", "hvumpar", "hvumpar"],
+					"ft": ["hvumpum", "hvumpið", "hvumpa"]
+				},
+				"þátíð": {
+					"et": ["hvumpaði", "hvumpaðir", "hvumpaði"],
+					"ft": ["hvumpuðum", "hvumpuðuð", "hvumpuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["hvumpi", "hvumpir", "hvumpi"],
+					"ft": ["hvumpum", "hvumpið", "hvumpi"]
+				},
+				"þátíð": {
+					"et": ["hvumpaði", "hvumpaðir", "hvumpaði"],
+					"ft": ["hvumpuðum", "hvumpuðuð", "hvumpuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "hvumparðu",
+					"ft": "hvumpiði"
+				},
+				"þátíð": {
+					"et": "hvumpaðirðu",
+					"ft": "hvumpuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "hvumpirðu",
+					"ft": "hvumpiði"
+				},
+				"þátíð": {
+					"et": "hvumpaðirðu",
+					"ft": "hvumpuðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "hvumpandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["hvumpaður", "hvumpaðan", "hvumpuðum", "hvumpaðs"],
+					"kvk": ["hvumpuð", "hvumpaða", "hvumpaðri", "hvumpaðrar"],
+					"hk": ["hvumpað", "hvumpað", "hvumpuðu", "hvumpaðs"]
+				},
+				"ft": {
+					"kk": ["hvumpaðir", "hvumpaða", "hvumpuðum", "hvumpaðra"],
+					"kvk": ["hvumpaðar", "hvumpaðar", "hvumpuðum", "hvumpaðra"],
+					"hk": ["hvumpuð", "hvumpuð", "hvumpuðum", "hvumpaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-hvumpa",
+	"hash": "8b58c20a12cbd94ec380caad03b7bd7496d8a3874775a40013156231045324c7"
+}

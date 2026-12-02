@@ -3,9 +3,20 @@
 	"flokkur": "sérnafn",
 	"undirflokkur": "örnefni",
 	"kyn": "hk",
+	"samsett": [
+		{
+			"mynd": "Núpa",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-núpur-kk"
+		},
+		{
+			"beygingar": ["et-ág"],
+			"kennistrengur": "no-kot-hk"
+		}
+	],
 	"et": {
-		"ág": ["Áskot", "Áskot", "Áskoti", "Áskots"]
+		"ág": ["Núpakot", "Núpakot", "Núpakoti", "Núpakots"]
 	},
 	"kennistrengur": "sérn.ön-Núpakot-hk",
-	"hash": "9180ed6bfc7ba7ef6c06c76b85e760b8f14e6c03084ddd9855a2ee41560aed07"
+	"hash": "e210df46d6758028f6cd769d2beb066ff2044017ec55244c4f2ccbbdc03726cc"
 }

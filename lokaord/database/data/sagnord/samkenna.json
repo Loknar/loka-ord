@@ -1,0 +1,109 @@
+{
+	"orð": "samkenna",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "sam",
+			"samsetning": "stofn",
+			"kennistrengur": "fn.óákv-samur"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-kenna"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "samkenna",
+		"sagnbót": "samkennt",
+		"boðháttur": {
+			"stýfður": "samkenn",
+			"et": "samkenndu",
+			"ft": "samkennið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["samkenni", "samkennir", "samkennir"],
+					"ft": ["samkennum", "samkennið", "samkenna"]
+				},
+				"þátíð": {
+					"et": ["samkenndi", "samkenndir", "samkenndi"],
+					"ft": ["samkenndum", "samkennduð", "samkenndu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["samkenni", "samkennir", "samkenni"],
+					"ft": ["samkennum", "samkennið", "samkenni"]
+				},
+				"þátíð": {
+					"et": ["samkenndi", "samkenndir", "samkenndi"],
+					"ft": ["samkenndum", "samkennduð", "samkenndu"]
+				}
+			}
+		},
+		"ópersónuleg": {
+			"frumlag": "eignarfałl",
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["samkennir", "samkennir", "samkennir"],
+					"ft": ["samkennir", "samkennir", "samkennir"]
+				},
+				"þátíð": {
+					"et": ["samkenndi", "samkenndi", "samkenndi"],
+					"ft": ["samkenndi", "samkenndi", "samkenndi"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["samkenni", "samkenni", "samkenni"],
+					"ft": ["samkenni", "samkenni", "samkenni"]
+				},
+				"þátíð": {
+					"et": ["samkenndi", "samkenndi", "samkenndi"],
+					"ft": ["samkenndi", "samkenndi", "samkenndi"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "samkennirðu",
+					"ft": "samkenniði"
+				},
+				"þátíð": {
+					"et": "samkenndirðu",
+					"ft": "samkennduði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "samkennirðu",
+					"ft": "samkenniði"
+				},
+				"þátíð": {
+					"et": "samkenndirðu",
+					"ft": "samkennduði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["samkenndur", "samkenndan", "samkenndum", "samkennds"],
+					"kvk": ["samkennd", "samkennda", "samkenndri", "samkenndrar"],
+					"hk": ["samkennt", "samkennt", "samkenndu", "samkennds"]
+				},
+				"ft": {
+					"kk": ["samkenndir", "samkennda", "samkenndum", "samkenndra"],
+					"kvk": ["samkenndar", "samkenndar", "samkenndum", "samkenndra"],
+					"hk": ["samkennd", "samkennd", "samkenndum", "samkenndra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-samkenna",
+	"hash": "58fc82356bfba09589fd323fa2d0c03f7553a90487c5b7ba12e960cb0ae011d3"
+}
