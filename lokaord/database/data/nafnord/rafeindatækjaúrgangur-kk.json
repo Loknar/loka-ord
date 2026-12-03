@@ -4,28 +4,12 @@
 	"kyn": "kk",
 	"samsett": [
 		{
-			"mynd": "raf",
-			"samsetning": "stofn",
-			"kennistrengur": "no-raf-hk"
-		},
-		{
-			"mynd": "einda",
+			"mynd": "rafeindatækja",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-eind-kvk"
+			"kennistrengur": "no-rafeindatæki-hk"
 		},
 		{
-			"mynd": "tækja",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-tæki-hk"
-		},
-		{
-			"mynd": "úr",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-úr"
-		},
-		{
-			"beygingar": ["et"],
-			"kennistrengur": "no-gangur-kk"
+			"kennistrengur": "no-úrgangur-kk"
 		}
 	],
 	"et": {
@@ -33,5 +17,5 @@
 		"mg": ["rafeindatækjaúrgangurinn", "rafeindatækjaúrganginn", "rafeindatækjaúrganginum", "rafeindatækjaúrgangsins"]
 	},
 	"kennistrengur": "no-rafeindatækjaúrgangur-kk",
-	"hash": "be5964ffe5d8efbad498400e2c1d315b18f3dc03291ec5ec84fb3050ff06cb36"
+	"hash": "4cb869672fbe0cb5bd84b970e5a70356d82ec0703b13bba7493bad47de45144c"
 }
