@@ -1,0 +1,135 @@
+{
+	"orð": "krauna",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "kraun",
+			"samsetning": "stofn",
+			"kennistrengur": "no-kraun-hk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "krauna",
+		"sagnbót": "kraunað",
+		"boðháttur": {
+			"stýfður": "krauna",
+			"et": "kraunaðu",
+			"ft": "kraunið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["krauna", "kraunar", "kraunar"],
+					"ft": ["kraunum", "kraunið", "krauna"]
+				},
+				"þátíð": {
+					"et": ["kraunaði", "kraunaðir", "kraunaði"],
+					"ft": ["kraunuðum", "kraunuðuð", "kraunuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["krauni", "kraunir", "krauni"],
+					"ft": ["kraunum", "kraunið", "krauni"]
+				},
+				"þátíð": {
+					"et": ["kraunaði", "kraunaðir", "kraunaði"],
+					"ft": ["kraunuðum", "kraunuðuð", "kraunuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "kraunarðu",
+					"ft": "krauniði"
+				},
+				"þátíð": {
+					"et": "kraunaðirðu",
+					"ft": "kraunuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "kraunirðu",
+					"ft": "krauniði"
+				},
+				"þátíð": {
+					"et": "kraunaðirðu",
+					"ft": "kraunuðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "kraunast",
+		"sagnbót": "kraunast",
+		"boðháttur": {
+			"et": "kraunastu",
+			"ft": "kraunist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["kraunast", "kraunast", "kraunast"],
+					"ft": ["kraunumst", "kraunist", "kraunast"]
+				},
+				"þátíð": {
+					"et": ["kraunaðist", "kraunaðist", "kraunaðist"],
+					"ft": ["kraunuðumst", "kraunuðust", "kraunuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["kraunist", "kraunist", "kraunist"],
+					"ft": ["kraunumst", "kraunist", "kraunist"]
+				},
+				"þátíð": {
+					"et": ["kraunaðist", "kraunaðist", "kraunaðist"],
+					"ft": ["kraunuðumst", "kraunuðust", "kraunuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "kraunastu"
+				},
+				"þátíð": {
+					"et": "kraunaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "kraunistu"
+				},
+				"þátíð": {
+					"et": "kraunaðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "kraunandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["kraunaður", "kraunaðan", "kraunuðum", "kraunaðs"],
+					"kvk": ["kraunuð", "kraunaða", "kraunaðri", "kraunaðrar"],
+					"hk": ["kraunað", "kraunað", "kraunuðu", "kraunaðs"]
+				},
+				"ft": {
+					"kk": ["kraunaðir", "kraunaða", "kraunuðum", "kraunaðra"],
+					"kvk": ["kraunaðar", "kraunaðar", "kraunuðum", "kraunaðra"],
+					"hk": ["kraunuð", "kraunuð", "kraunuðum", "kraunaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-krauna",
+	"hash": "e1cbc08d4861ea6595fb1ddddbdba86569247093cca058158a5dd88f83c6e19f"
+}
