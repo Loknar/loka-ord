@@ -1,0 +1,74 @@
+{
+	"orð": "dauðskamma",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "dauð",
+			"samsetning": "stofn",
+			"kennistrengur": "no-dauði-kk"
+		},
+		{
+			"beygingar": ["germynd-persónuleg", "miðmynd-persónuleg"],
+			"kennistrengur": "so-skamma"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "dauðskamma",
+		"sagnbót": "dauðskammað",
+		"boðháttur": {
+			"stýfður": "dauðskamma",
+			"et": "dauðskammaðu",
+			"ft": "dauðskammið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["dauðskamma", "dauðskammar", "dauðskammar"],
+					"ft": ["dauðskömmum", "dauðskammið", "dauðskamma"]
+				},
+				"þátíð": {
+					"et": ["dauðskammaði", "dauðskammaðir", "dauðskammaði"],
+					"ft": ["dauðskömmuðum", "dauðskömmuðuð", "dauðskömmuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["dauðskammi", "dauðskammir", "dauðskammi"],
+					"ft": ["dauðskömmum", "dauðskammið", "dauðskammi"]
+				},
+				"þátíð": {
+					"et": ["dauðskammaði", "dauðskammaðir", "dauðskammaði"],
+					"ft": ["dauðskömmuðum", "dauðskömmuðuð", "dauðskömmuðu"]
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "dauðskammast",
+		"sagnbót": "dauðskammast",
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["dauðskammast", "dauðskammast", "dauðskammast"],
+					"ft": ["dauðskömmumst", "dauðskammist", "dauðskammast"]
+				},
+				"þátíð": {
+					"et": ["dauðskammaðist", "dauðskammaðist", "dauðskammaðist"],
+					"ft": ["dauðskömmuðumst", "dauðskömmuðust", "dauðskömmuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["dauðskammist", "dauðskammist", "dauðskammist"],
+					"ft": ["dauðskömmumst", "dauðskammist", "dauðskammist"]
+				},
+				"þátíð": {
+					"et": ["dauðskammaðist", "dauðskammaðist", "dauðskammaðist"],
+					"ft": ["dauðskömmuðumst", "dauðskömmuðust", "dauðskömmuðust"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-dauðskamma",
+	"hash": "bc97f4a297f8e4fcce4472b64dd0a6862c95a1c7b5f385d44374c8de8822ee1f"
+}

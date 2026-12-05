@@ -1,0 +1,135 @@
+{
+	"orð": "humma",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "humm",
+			"samsetning": "stofn",
+			"kennistrengur": "no-humm-hk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "humma",
+		"sagnbót": "hummað",
+		"boðháttur": {
+			"stýfður": "humma",
+			"et": "hummaðu",
+			"ft": "hummið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["humma", "hummar", "hummar"],
+					"ft": ["hummum", "hummið", "humma"]
+				},
+				"þátíð": {
+					"et": ["hummaði", "hummaðir", "hummaði"],
+					"ft": ["hummuðum", "hummuðuð", "hummuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["hummi", "hummir", "hummi"],
+					"ft": ["hummum", "hummið", "hummi"]
+				},
+				"þátíð": {
+					"et": ["hummaði", "hummaðir", "hummaði"],
+					"ft": ["hummuðum", "hummuðuð", "hummuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "hummarðu",
+					"ft": "hummiði"
+				},
+				"þátíð": {
+					"et": "hummaðirðu",
+					"ft": "hummuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "hummirðu",
+					"ft": "hummiði"
+				},
+				"þátíð": {
+					"et": "hummaðirðu",
+					"ft": "hummuðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "hummast",
+		"sagnbót": "hummast",
+		"boðháttur": {
+			"et": "hummastu",
+			"ft": "hummist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["hummast", "hummast", "hummast"],
+					"ft": ["hummumst", "hummist", "hummast"]
+				},
+				"þátíð": {
+					"et": ["hummaðist", "hummaðist", "hummaðist"],
+					"ft": ["hummuðumst", "hummuðust", "hummuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["hummist", "hummist", "hummist"],
+					"ft": ["hummumst", "hummist", "hummist"]
+				},
+				"þátíð": {
+					"et": ["hummaðist", "hummaðist", "hummaðist"],
+					"ft": ["hummuðumst", "hummuðust", "hummuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "hummastu"
+				},
+				"þátíð": {
+					"et": "hummaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "hummistu"
+				},
+				"þátíð": {
+					"et": "hummaðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "hummandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["hummaður", "hummaðan", "hummuðum", "hummaðs"],
+					"kvk": ["hummuð", "hummaða", "hummaðri", "hummaðrar"],
+					"hk": ["hummað", "hummað", "hummuðu", "hummaðs"]
+				},
+				"ft": {
+					"kk": ["hummaðir", "hummaða", "hummuðum", "hummaðra"],
+					"kvk": ["hummaðar", "hummaðar", "hummuðum", "hummaðra"],
+					"hk": ["hummuð", "hummuð", "hummuðum", "hummaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-humma",
+	"hash": "d4b8cec3097b362e1dd2c493bf33f8e5978781cfa30a182c3c034574eb0fcce8"
+}

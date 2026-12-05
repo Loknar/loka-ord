@@ -1,0 +1,47 @@
+{
+	"orð": "framapotast",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "frama",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-frami-kk"
+		},
+		{
+			"beygingar": ["miðmynd-persónuleg"],
+			"kennistrengur": "so-pota"
+		}
+	],
+	"miðmynd": {
+		"nafnháttur": "framapotast",
+		"sagnbót": "framapotast",
+		"boðháttur": {
+			"et": "framapotastu",
+			"ft": "framapotist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["framapotast", "framapotast", "framapotast"],
+					"ft": ["framapotumst", "framapotist", "framapotast"]
+				},
+				"þátíð": {
+					"et": ["framapotaðist", "framapotaðist", "framapotaðist"],
+					"ft": ["framapotuðumst", "framapotuðust", "framapotuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["framapotist", "framapotist", "framapotist"],
+					"ft": ["framapotumst", "framapotist", "framapotist"]
+				},
+				"þátíð": {
+					"et": ["framapotaðist", "framapotaðist", "framapotaðist"],
+					"ft": ["framapotuðumst", "framapotuðust", "framapotuðust"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-framapotast",
+	"hash": "f5f6f1e2b9c56bf1b98a39770c943fd7da53dcf4e01df73a2f420d16cfa51f63"
+}

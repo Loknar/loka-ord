@@ -4,14 +4,9 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "skuld",
-			"samsetning": "stofn",
-			"kennistrengur": "no-skuld-kvk"
-		},
-		{
-			"mynd": "bindinga",
+			"mynd": "skuldbindinga",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-binding-kvk"
+			"kennistrengur": "no-skuldbinding-kvk"
 		},
 		{
 			"kennistrengur": "no-skrá-kvk"
@@ -26,5 +21,5 @@
 		"mg": ["skuldbindingaskrárnar", "skuldbindingaskrárnar", "skuldbindingaskránum", "skuldbindingaskránna"]
 	},
 	"kennistrengur": "no-skuldbindingaskrá-kvk",
-	"hash": "7720b114999bddb58ff08abccfd4f3419998f2b8cb7f1e029873b9e43d85b2d8"
+	"hash": "f3050cbf2b1b9ddb4e0bb75c49edf79b8c4cdaeb92af817c7a777ae5c47ac953"
 }
