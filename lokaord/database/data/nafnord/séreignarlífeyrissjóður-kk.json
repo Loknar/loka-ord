@@ -4,24 +4,14 @@
 	"kyn": "kk",
 	"samsett": [
 		{
-			"mynd": "sér",
-			"samsetning": "stofn",
-			"kennistrengur": "fn.a-sig"
-		},
-		{
-			"mynd": "eignar",
+			"mynd": "séreignar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-eign-kvk"
+			"kennistrengur": "no-séreign-kvk"
 		},
 		{
-			"mynd": "líf",
-			"samsetning": "stofn",
-			"kennistrengur": "no-líf-hk"
-		},
-		{
-			"mynd": "eyris",
+			"mynd": "lífeyris",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-eyrir-kk"
+			"kennistrengur": "no-lífeyrir-kk"
 		},
 		{
 			"kennistrengur": "no-sjóður-kk"
@@ -36,5 +26,5 @@
 		"mg": ["séreignarlífeyrissjóðirnir", "séreignarlífeyrissjóðina", "séreignarlífeyrissjóðunum", "séreignarlífeyrissjóðanna"]
 	},
 	"kennistrengur": "no-séreignarlífeyrissjóður-kk",
-	"hash": "775a329ff656617cc3cf56044c7450451f64170aeef3735c0537a25005e20ddb"
+	"hash": "678d7879437652b9629e0b039f624f00ab27c958addb4eb3806ba64b6572b3be"
 }

@@ -4,14 +4,9 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "vald",
-			"samsetning": "stofn",
-			"kennistrengur": "no-vald-hk"
-		},
-		{
-			"mynd": "missis",
+			"mynd": "valdmissis",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-missir-kk"
+			"kennistrengur": "no-valdmissir-kk"
 		},
 		{
 			"kennistrengur": "no-gremja-kvk"
@@ -22,5 +17,5 @@
 		"mg": ["valdmissisgremjan", "valdmissisgremjuna", "valdmissisgremjunni", "valdmissisgremjunnar"]
 	},
 	"kennistrengur": "no-valdmissisgremja-kvk",
-	"hash": "21413b57501a3b41191cd633e814699bd73fb44c7bd7b382ac96dc7a75fd6174"
+	"hash": "e33c85f214fbe58e5263730ae810fb29efe2242a918f32fc3d4addc140f52940"
 }
