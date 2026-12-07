@@ -1,0 +1,87 @@
+{
+	"orð": "dikta",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "dikt",
+			"samsetning": "stofn",
+			"kennistrengur": "no-dikta-kvk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "dikta",
+		"sagnbót": "diktað",
+		"boðháttur": {
+			"stýfður": "dikta",
+			"et": "diktaðu",
+			"ft": "diktið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["dikta", "diktar", "diktar"],
+					"ft": ["diktum", "diktið", "dikta"]
+				},
+				"þátíð": {
+					"et": ["diktaði", "diktaðir", "diktaði"],
+					"ft": ["diktuðum", "diktuðuð", "diktuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["dikti", "diktir", "dikti"],
+					"ft": ["diktum", "diktið", "dikti"]
+				},
+				"þátíð": {
+					"et": ["diktaði", "diktaðir", "diktaði"],
+					"ft": ["diktuðum", "diktuðuð", "diktuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "diktarðu",
+					"ft": "diktiði"
+				},
+				"þátíð": {
+					"et": "diktaðirðu",
+					"ft": "diktuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "diktirðu",
+					"ft": "diktiði"
+				},
+				"þátíð": {
+					"et": "diktaðirðu",
+					"ft": "diktuðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "diktandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["diktaður", "diktaðan", "diktuðum", "diktaðs"],
+					"kvk": ["diktuð", "diktaða", "diktaðri", "diktaðrar"],
+					"hk": ["diktað", "diktað", "diktuðu", "diktaðs"]
+				},
+				"ft": {
+					"kk": ["diktaðir", "diktaða", "diktuðum", "diktaðra"],
+					"kvk": ["diktaðar", "diktaðar", "diktuðum", "diktaðra"],
+					"hk": ["diktuð", "diktuð", "diktuðum", "diktaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-dikta",
+	"hash": "83784201f074a58d2ed1d3129a775650dd58e474ad539bd82fee6da37aa37aff"
+}

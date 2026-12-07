@@ -1,0 +1,48 @@
+{
+	"orð": "gjörsamlegur",
+	"flokkur": "lýsingarorð",
+	"samsett": [
+		{
+			"mynd": "gjör",
+			"samsetning": "stofn",
+			"kennistrengur": "no-gjör-hk"
+		},
+		{
+			"mynd": "sam",
+			"samsetning": "stofn",
+			"kennistrengur": "so-sama"
+		},
+		{
+			"beygingar": ["frumstig"],
+			"kennistrengur": "lo-legur-ó"
+		}
+	],
+	"frumstig": {
+		"sb": {
+			"et": {
+				"kk": ["gjörsamlegur", "gjörsamlegan", "gjörsamlegum", "gjörsamlegs"],
+				"kvk": ["gjörsamleg", "gjörsamlega", "gjörsamlegri", "gjörsamlegrar"],
+				"hk": ["gjörsamlegt", "gjörsamlegt", "gjörsamlegu", "gjörsamlegs"]
+			},
+			"ft": {
+				"kk": ["gjörsamlegir", "gjörsamlega", "gjörsamlegum", "gjörsamlegra"],
+				"kvk": ["gjörsamlegar", "gjörsamlegar", "gjörsamlegum", "gjörsamlegra"],
+				"hk": ["gjörsamleg", "gjörsamleg", "gjörsamlegum", "gjörsamlegra"]
+			}
+		},
+		"vb": {
+			"et": {
+				"kk": ["gjörsamlegi", "gjörsamlega", "gjörsamlega", "gjörsamlega"],
+				"kvk": ["gjörsamlega", "gjörsamlegu", "gjörsamlegu", "gjörsamlegu"],
+				"hk": ["gjörsamlega", "gjörsamlega", "gjörsamlega", "gjörsamlega"]
+			},
+			"ft": {
+				"kk": ["gjörsamlegu", "gjörsamlegu", "gjörsamlegu", "gjörsamlegu"],
+				"kvk": ["gjörsamlegu", "gjörsamlegu", "gjörsamlegu", "gjörsamlegu"],
+				"hk": ["gjörsamlegu", "gjörsamlegu", "gjörsamlegu", "gjörsamlegu"]
+			}
+		}
+	},
+	"kennistrengur": "lo-gjörsamlegur",
+	"hash": "dc8a4e551f3e144a3340cf4c00be53d5f3c08442cd281ff26bd3fe719c128edb"
+}

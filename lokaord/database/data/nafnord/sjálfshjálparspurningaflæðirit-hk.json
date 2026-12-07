@@ -4,14 +4,9 @@
 	"kyn": "hk",
 	"samsett": [
 		{
-			"mynd": "sjálfs",
+			"mynd": "sjálfshjálpar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-sjálf-hk"
-		},
-		{
-			"mynd": "hjálpar",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-hjálp-kvk"
+			"kennistrengur": "no-sjálfshjálp-kvk"
 		},
 		{
 			"mynd": "spurninga",
@@ -19,12 +14,7 @@
 			"kennistrengur": "no-spurning-kvk"
 		},
 		{
-			"mynd": "flæði",
-			"samsetning": "stofn",
-			"kennistrengur": "no-flæði-hk"
-		},
-		{
-			"kennistrengur": "no-rit-hk"
+			"kennistrengur": "no-flæðirit-hk"
 		}
 	],
 	"et": {
@@ -36,5 +26,5 @@
 		"mg": ["sjálfshjálparspurningaflæðiritin", "sjálfshjálparspurningaflæðiritin", "sjálfshjálparspurningaflæðiritunum", "sjálfshjálparspurningaflæðiritanna"]
 	},
 	"kennistrengur": "no-sjálfshjálparspurningaflæðirit-hk",
-	"hash": "50363216167095ab07f590b08f9f98627c9a35d0f0b6600d6c86975bfdb4e272"
+	"hash": "97a35ab1574537e327bd09f9baabde94c5acd23ec096871cbe16555408012c0f"
 }

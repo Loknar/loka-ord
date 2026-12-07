@@ -4,19 +4,9 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "tauga",
+			"mynd": "taugasjúkdóma",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-taug-kvk"
-		},
-		{
-			"mynd": "sjúk",
-			"samsetning": "stofn",
-			"kennistrengur": "lo-sjúkur"
-		},
-		{
-			"mynd": "dóma",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-dómur-kk"
+			"kennistrengur": "no-taugasjúkdómur-kk"
 		},
 		{
 			"kennistrengur": "no-skrá-kvk"
@@ -31,5 +21,5 @@
 		"mg": ["taugasjúkdómaskrárnar", "taugasjúkdómaskrárnar", "taugasjúkdómaskránum", "taugasjúkdómaskránna"]
 	},
 	"kennistrengur": "no-taugasjúkdómaskrá-kvk",
-	"hash": "fecc13f9501cbcd0fa1b1fb087da7998e81ea92b5f6d20b9f48c7a4c71c05aa2"
+	"hash": "183e862d912f18734f92933f417efa9a465f41a0519334e13eb2f7b92b59931f"
 }

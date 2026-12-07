@@ -1,0 +1,99 @@
+{
+	"orð": "hryggbrjóta",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "hrygg",
+			"samsetning": "stofn",
+			"kennistrengur": "no-hryggur-kk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur"],
+			"kennistrengur": "so-brjóta"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "hryggbrjóta",
+		"sagnbót": "hryggbrotið",
+		"boðháttur": {
+			"stýfður": "hryggbrjót",
+			"et": "hryggbrjóttu",
+			"ft": "hryggbrjótið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["hryggbrýt", "hryggbrýtur", "hryggbrýtur"],
+					"ft": ["hryggbrjótum", "hryggbrjótið", "hryggbrjóta"]
+				},
+				"þátíð": {
+					"et": ["hryggbraut", "hryggbraust", "hryggbraut"],
+					"ft": ["hryggbrutum", "hryggbrutuð", "hryggbrutu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["hryggbrjóti", "hryggbrjótir", "hryggbrjóti"],
+					"ft": ["hryggbrjótum", "hryggbrjótið", "hryggbrjóti"]
+				},
+				"þátíð": {
+					"et": ["hryggbryti", "hryggbrytir", "hryggbryti"],
+					"ft": ["hryggbrytum", "hryggbrytuð", "hryggbrytu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "hryggbrýturðu",
+					"ft": "hryggbrjótiði"
+				},
+				"þátíð": {
+					"et": "hryggbraustu",
+					"ft": "hryggbrutuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "hryggbrjótirðu",
+					"ft": "hryggbrjótiði"
+				},
+				"þátíð": {
+					"et": "hryggbrytirðu",
+					"ft": "hryggbrytuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "hryggbrjótandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["hryggbrotinn", "hryggbrotinn", "hryggbrotnum", "hryggbrotins"],
+					"kvk": ["hryggbrotin", "hryggbrotna", "hryggbrotinni", "hryggbrotinnar"],
+					"hk": ["hryggbrotið", "hryggbrotið", "hryggbrotnu", "hryggbrotins"]
+				},
+				"ft": {
+					"kk": ["hryggbrotnir", "hryggbrotna", "hryggbrotnum", "hryggbrotinna"],
+					"kvk": ["hryggbrotnar", "hryggbrotnar", "hryggbrotnum", "hryggbrotinna"],
+					"hk": ["hryggbrotin", "hryggbrotin", "hryggbrotnum", "hryggbrotinna"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["hryggbrotni", "hryggbrotna", "hryggbrotna", "hryggbrotna"],
+					"kvk": ["hryggbrotna", "hryggbrotnu", "hryggbrotnu", "hryggbrotnu"],
+					"hk": ["hryggbrotna", "hryggbrotna", "hryggbrotna", "hryggbrotna"]
+				},
+				"ft": {
+					"kk": ["hryggbrotnu", "hryggbrotnu", "hryggbrotnu", "hryggbrotnu"],
+					"kvk": ["hryggbrotnu", "hryggbrotnu", "hryggbrotnu", "hryggbrotnu"],
+					"hk": ["hryggbrotnu", "hryggbrotnu", "hryggbrotnu", "hryggbrotnu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-hryggbrjóta",
+	"hash": "bed90f5dcd9347e5a36037c53f16e327c4c8338d78922c4653c1e6f6f788263f"
+}

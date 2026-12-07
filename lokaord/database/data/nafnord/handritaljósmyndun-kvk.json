@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "hand",
-			"samsetning": "stofn",
-			"kennistrengur": "no-hönd-kvk"
-		},
-		{
-			"mynd": "rita",
+			"mynd": "handrita",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-rit-hk"
+			"kennistrengur": "no-handrit-hk"
 		},
 		{
-			"mynd": "ljós",
-			"samsetning": "stofn",
-			"kennistrengur": "no-ljós-hk"
-		},
-		{
-			"kennistrengur": "no-myndun-kvk"
+			"kennistrengur": "no-ljósmyndun-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["handritaljósmyndanirnar", "handritaljósmyndanirnar", "handritaljósmyndununum", "handritaljósmyndananna"]
 	},
 	"kennistrengur": "no-handritaljósmyndun-kvk",
-	"hash": "5b13e66c4e01d88f3deb44332bf25b3ec4f6f9569d4110697a9fd789b5387c3d"
+	"hash": "a4d577b950784aae2ec5b026b30574cbceaf13f92b80421de5e979bfbd1782c9"
 }

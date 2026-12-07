@@ -1,0 +1,73 @@
+{
+	"orð": "vætla",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "vætl",
+			"samsetning": "stofn",
+			"kennistrengur": "no-vætla-kvk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "vætla",
+		"sagnbót": "vætlað",
+		"boðháttur": {
+			"stýfður": "vætla",
+			"et": "vætlaðu",
+			"ft": "vætlið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["vætla", "vætlar", "vætlar"],
+					"ft": ["vætlum", "vætlið", "vætla"]
+				},
+				"þátíð": {
+					"et": ["vætlaði", "vætlaðir", "vætlaði"],
+					"ft": ["vætluðum", "vætluðuð", "vætluðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["vætli", "vætlir", "vætli"],
+					"ft": ["vætlum", "vætlið", "vætli"]
+				},
+				"þátíð": {
+					"et": ["vætlaði", "vætlaðir", "vætlaði"],
+					"ft": ["vætluðum", "vætluðuð", "vætluðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "vætlarðu",
+					"ft": "vætliði"
+				},
+				"þátíð": {
+					"et": "vætlaðirðu",
+					"ft": "vætluðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "vætlirðu",
+					"ft": "vætliði"
+				},
+				"þátíð": {
+					"et": "vætlaðirðu",
+					"ft": "vætluðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "vætlandi"
+	},
+	"kennistrengur": "so-vætla",
+	"hash": "5918571e21ec010c4a3b22e12f14eac45347073295f0b0c1e23d54de8d4516f6"
+}

@@ -1,0 +1,48 @@
+{
+	"orð": "persónugervanlegur",
+	"flokkur": "lýsingarorð",
+	"samsett": [
+		{
+			"mynd": "persónu",
+			"samsetning": "stofn",
+			"kennistrengur": "no-persóna-kvk"
+		},
+		{
+			"mynd": "gervan",
+			"samsetning": "bandstafs",
+			"kennistrengur": "no-gervi-hk"
+		},
+		{
+			"beygingar": ["frumstig"],
+			"kennistrengur": "lo-legur-ó"
+		}
+	],
+	"frumstig": {
+		"sb": {
+			"et": {
+				"kk": ["persónugervanlegur", "persónugervanlegan", "persónugervanlegum", "persónugervanlegs"],
+				"kvk": ["persónugervanleg", "persónugervanlega", "persónugervanlegri", "persónugervanlegrar"],
+				"hk": ["persónugervanlegt", "persónugervanlegt", "persónugervanlegu", "persónugervanlegs"]
+			},
+			"ft": {
+				"kk": ["persónugervanlegir", "persónugervanlega", "persónugervanlegum", "persónugervanlegra"],
+				"kvk": ["persónugervanlegar", "persónugervanlegar", "persónugervanlegum", "persónugervanlegra"],
+				"hk": ["persónugervanleg", "persónugervanleg", "persónugervanlegum", "persónugervanlegra"]
+			}
+		},
+		"vb": {
+			"et": {
+				"kk": ["persónugervanlegi", "persónugervanlega", "persónugervanlega", "persónugervanlega"],
+				"kvk": ["persónugervanlega", "persónugervanlegu", "persónugervanlegu", "persónugervanlegu"],
+				"hk": ["persónugervanlega", "persónugervanlega", "persónugervanlega", "persónugervanlega"]
+			},
+			"ft": {
+				"kk": ["persónugervanlegu", "persónugervanlegu", "persónugervanlegu", "persónugervanlegu"],
+				"kvk": ["persónugervanlegu", "persónugervanlegu", "persónugervanlegu", "persónugervanlegu"],
+				"hk": ["persónugervanlegu", "persónugervanlegu", "persónugervanlegu", "persónugervanlegu"]
+			}
+		}
+	},
+	"kennistrengur": "lo-persónugervanlegur",
+	"hash": "dc0d492da304fd99bac39f71466d45e59b10831070107df7ef8f0e1f072ba3f6"
+}

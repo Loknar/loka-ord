@@ -2,6 +2,16 @@
 	"orð": "væta",
 	"flokkur": "nafnorð",
 	"kyn": "kvk",
+	"samsett": [
+		{
+			"mynd": "væt",
+			"samsetning": "stofn",
+			"kennistrengur": "so-væta"
+		},
+		{
+			"kennistrengur": "no-a-kvk-ó"
+		}
+	],
 	"et": {
 		"ág": ["væta", "vætu", "vætu", "vætu"],
 		"mg": ["vætan", "vætuna", "vætunni", "vætunnar"]
@@ -11,5 +21,5 @@
 		"mg": ["væturnar", "væturnar", "vætunum", "vætanna"]
 	},
 	"kennistrengur": "no-væta-kvk",
-	"hash": "235a54bdf0dbf8022fede74e4e4ae0bef6df2efc8fe7c0f6a32924224e41fee2"
+	"hash": "137b8ee626c003d6b838596d7a0e85c4d255076ca4f7a4e955a601c5fb251929"
 }
