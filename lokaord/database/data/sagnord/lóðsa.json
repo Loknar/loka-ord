@@ -1,0 +1,135 @@
+{
+	"orð": "lóðsa",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "lóðs",
+			"samsetning": "stofn",
+			"kennistrengur": "no-lóðs-kk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "lóðsa",
+		"sagnbót": "lóðsað",
+		"boðháttur": {
+			"stýfður": "lóðsa",
+			"et": "lóðsaðu",
+			"ft": "lóðsið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["lóðsa", "lóðsar", "lóðsar"],
+					"ft": ["lóðsum", "lóðsið", "lóðsa"]
+				},
+				"þátíð": {
+					"et": ["lóðsaði", "lóðsaðir", "lóðsaði"],
+					"ft": ["lóðsuðum", "lóðsuðuð", "lóðsuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["lóðsi", "lóðsir", "lóðsi"],
+					"ft": ["lóðsum", "lóðsið", "lóðsi"]
+				},
+				"þátíð": {
+					"et": ["lóðsaði", "lóðsaðir", "lóðsaði"],
+					"ft": ["lóðsuðum", "lóðsuðuð", "lóðsuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "lóðsarðu",
+					"ft": "lóðsiði"
+				},
+				"þátíð": {
+					"et": "lóðsaðirðu",
+					"ft": "lóðsuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "lóðsirðu",
+					"ft": "lóðsiði"
+				},
+				"þátíð": {
+					"et": "lóðsaðirðu",
+					"ft": "lóðsuðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "lóðsast",
+		"sagnbót": "lóðsast",
+		"boðháttur": {
+			"et": "lóðsastu",
+			"ft": "lóðsist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["lóðsast", "lóðsast", "lóðsast"],
+					"ft": ["lóðsumst", "lóðsist", "lóðsast"]
+				},
+				"þátíð": {
+					"et": ["lóðsaðist", "lóðsaðist", "lóðsaðist"],
+					"ft": ["lóðsuðumst", "lóðsuðust", "lóðsuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["lóðsist", "lóðsist", "lóðsist"],
+					"ft": ["lóðsumst", "lóðsist", "lóðsist"]
+				},
+				"þátíð": {
+					"et": ["lóðsaðist", "lóðsaðist", "lóðsaðist"],
+					"ft": ["lóðsuðumst", "lóðsuðust", "lóðsuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "lóðsastu"
+				},
+				"þátíð": {
+					"et": "lóðsaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "lóðsistu"
+				},
+				"þátíð": {
+					"et": "lóðsaðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "lóðsandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["lóðsaður", "lóðsaðan", "lóðsuðum", "lóðsaðs"],
+					"kvk": ["lóðsuð", "lóðsaða", "lóðsaðri", "lóðsaðrar"],
+					"hk": ["lóðsað", "lóðsað", "lóðsuðu", "lóðsaðs"]
+				},
+				"ft": {
+					"kk": ["lóðsaðir", "lóðsaða", "lóðsuðum", "lóðsaðra"],
+					"kvk": ["lóðsaðar", "lóðsaðar", "lóðsuðum", "lóðsaðra"],
+					"hk": ["lóðsuð", "lóðsuð", "lóðsuðum", "lóðsaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-lóðsa",
+	"hash": "429b068069e64fe43d1080a75d613a95b4e674a79b237f856949d9dc2237bd47"
+}
