@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "gervi",
-			"samsetning": "stofn",
-			"kennistrengur": "no-gervi-hk"
-		},
-		{
-			"mynd": "greindar",
+			"mynd": "gervigreindar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-greind-kvk"
+			"kennistrengur": "no-gervigreind-kvk"
 		},
 		{
-			"mynd": "til",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-til"
-		},
-		{
-			"kennistrengur": "no-gáta-kvk"
+			"kennistrengur": "no-tilgáta-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["gervigreindartilgáturnar", "gervigreindartilgáturnar", "gervigreindartilgátunum", "gervigreindartilgátnanna"]
 	},
 	"kennistrengur": "no-gervigreindartilgáta-kvk",
-	"hash": "e966c46b286daad814a3ad456f3420cd9be765ede8c3b4cebacabccf0191588a"
+	"hash": "8ab74c1bda29318bd1afad3f9559c45f522aa30a2d4a77453928884b2b4d656f"
 }

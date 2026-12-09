@@ -8,7 +8,6 @@
 			"kennistrengur": "no-rit-hk"
 		},
 		{
-			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
 			"kennistrengur": "so-skoða"
 		}
 	],
@@ -123,9 +122,21 @@
 					"kvk": ["ritskoðaðar", "ritskoðaðar", "ritskoðuðum", "ritskoðaðra"],
 					"hk": ["ritskoðuð", "ritskoðuð", "ritskoðuðum", "ritskoðaðra"]
 				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["ritskoðaði", "ritskoðaða", "ritskoðaða", "ritskoðaða"],
+					"kvk": ["ritskoðaða", "ritskoðuðu", "ritskoðuðu", "ritskoðuðu"],
+					"hk": ["ritskoðaða", "ritskoðaða", "ritskoðaða", "ritskoðaða"]
+				},
+				"ft": {
+					"kk": ["ritskoðuðu", "ritskoðuðu", "ritskoðuðu", "ritskoðuðu"],
+					"kvk": ["ritskoðuðu", "ritskoðuðu", "ritskoðuðu", "ritskoðuðu"],
+					"hk": ["ritskoðuðu", "ritskoðuðu", "ritskoðuðu", "ritskoðuðu"]
+				}
 			}
 		}
 	},
 	"kennistrengur": "so-ritskoða",
-	"hash": "f18842f8801f714c9242b1faba7e13880c4dd1176e504f2d1cde6edda66437b5"
+	"hash": "09cf05494a0ecf1e8a89cb6d1d25ffc5c1b3009aca57083d3e4597935712f419"
 }

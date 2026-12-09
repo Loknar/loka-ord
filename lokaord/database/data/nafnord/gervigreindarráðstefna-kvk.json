@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "gervi",
-			"samsetning": "stofn",
-			"kennistrengur": "no-gervi-hk"
-		},
-		{
-			"mynd": "greindar",
+			"mynd": "gervigreindar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-greind-kvk"
+			"kennistrengur": "no-gervigreind-kvk"
 		},
 		{
-			"mynd": "ráð",
-			"samsetning": "stofn",
-			"kennistrengur": "no-ráð-hk"
-		},
-		{
-			"kennistrengur": "no-stefna-kvk"
+			"kennistrengur": "no-ráðstefna-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["gervigreindarráðstefnurnar", "gervigreindarráðstefnurnar", "gervigreindarráðstefnunum", "gervigreindarráðstefnanna"]
 	},
 	"kennistrengur": "no-gervigreindarráðstefna-kvk",
-	"hash": "ff781b79f27b089fd91fc17be36169736c32ff8e2062d8016a034f821ce35908"
+	"hash": "cd9c79a811e5010e89d9b65cba5c086ce864151d1c2e3143708e902eb1497ed0"
 }

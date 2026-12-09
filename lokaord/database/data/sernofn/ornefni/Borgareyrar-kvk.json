@@ -1,0 +1,22 @@
+{
+	"orð": "Borgareyrar",
+	"flokkur": "sérnafn",
+	"undirflokkur": "örnefni",
+	"kyn": "kvk",
+	"samsett": [
+		{
+			"mynd": "Borgar",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-borg-kvk"
+		},
+		{
+			"beygingar": ["ft-ág"],
+			"kennistrengur": "no-eyri-kvk"
+		}
+	],
+	"ft": {
+		"ág": ["Borgareyrar", "Borgareyrar", "Borgareyrum", "Borgareyra"]
+	},
+	"kennistrengur": "sérn.ön-Borgareyrar-kvk",
+	"hash": "8809f23f6d89baeabff4c34ce6f12596efb34f5ae9b396afa31c0c9ec93cdfed"
+}

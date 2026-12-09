@@ -4,22 +4,12 @@
 	"kyn": "hk",
 	"samsett": [
 		{
-			"mynd": "land",
-			"samsetning": "stofn",
-			"kennistrengur": "no-land-hk"
-		},
-		{
-			"mynd": "búnaðar",
+			"mynd": "landbúnaðar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-búnaður-kk"
+			"kennistrengur": "no-landbúnaður-kk"
 		},
 		{
-			"mynd": "sveitar",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-sveit-kvk"
-		},
-		{
-			"kennistrengur": "no-félag-hk"
+			"kennistrengur": "no-sveitarfélag-hk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["landbúnaðarsveitarfélögin", "landbúnaðarsveitarfélögin", "landbúnaðarsveitarfélögunum", "landbúnaðarsveitarfélaganna"]
 	},
 	"kennistrengur": "no-landbúnaðarsveitarfélag-hk",
-	"hash": "2fa682aa231fb94f3ae6c317485a8ed1cf29872c4c45ed4695f8e2d898cb6508"
+	"hash": "01e45752818e069c4d9fff6efc51c68650df1b203c7f98aeabc70bde0ce9220d"
 }

@@ -4,23 +4,13 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "fjár",
+			"mynd": "fjármála",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-fé-hk"
-		},
-		{
-			"mynd": "mála",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-mál-hk"
-		},
-		{
-			"mynd": "um",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-um"
+			"kennistrengur": "no-fjármál-hk"
 		},
 		{
 			"beygingar": ["et"],
-			"kennistrengur": "no-sýsla-kvk"
+			"kennistrengur": "no-umsýsla-kvk"
 		}
 	],
 	"et": {
@@ -28,5 +18,5 @@
 		"mg": ["fjármálaumsýslan", "fjármálaumsýsluna", "fjármálaumsýslunni", "fjármálaumsýslunnar"]
 	},
 	"kennistrengur": "no-fjármálaumsýsla-kvk",
-	"hash": "727daa0547ac18d58228ee6d251b093ed2f42bddd789ba196ab7e47f7663079d"
+	"hash": "e82847cb1978e2de71e668bd0d65d7b1d40c8e3223b67270f84bcf22454d67e7"
 }

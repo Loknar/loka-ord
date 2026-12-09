@@ -4,23 +4,12 @@
 	"kyn": "kk",
 	"samsett": [
 		{
-			"mynd": "garð",
-			"samsetning": "stofn",
-			"kennistrengur": "no-garður-kk"
-		},
-		{
-			"mynd": "yrkju",
+			"mynd": "garðyrkju",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-yrkja-kvk"
+			"kennistrengur": "no-garðyrkja-kvk"
 		},
 		{
-			"mynd": "úr",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-úr"
-		},
-		{
-			"beygingar": ["et"],
-			"kennistrengur": "no-gangur-kk"
+			"kennistrengur": "no-úrgangur-kk"
 		}
 	],
 	"et": {
@@ -28,5 +17,5 @@
 		"mg": ["garðyrkjuúrgangurinn", "garðyrkjuúrganginn", "garðyrkjuúrganginum", "garðyrkjuúrgangsins"]
 	},
 	"kennistrengur": "no-garðyrkjuúrgangur-kk",
-	"hash": "c69c2e74028ffaa6d5e2e349df6aa493ea3683914350ef1a7613339844cce1d3"
+	"hash": "7f063a921d6b9625a99734aea8a02491fae81b5845e9ee46b70f1a647ff3d742"
 }

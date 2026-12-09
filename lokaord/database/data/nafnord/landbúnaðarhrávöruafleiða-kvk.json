@@ -4,32 +4,17 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "land",
-			"samsetning": "stofn",
-			"kennistrengur": "no-land-hk"
-		},
-		{
-			"mynd": "búnaðar",
+			"mynd": "landbúnaðar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-búnaður-kk"
+			"kennistrengur": "no-landbúnaður-kk"
 		},
 		{
-			"mynd": "hrá",
-			"samsetning": "stofn",
-			"kennistrengur": "lo-hrár"
-		},
-		{
-			"mynd": "vöru",
+			"mynd": "hrávöru",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-vara-kvk"
+			"kennistrengur": "no-hrávara-kvk"
 		},
 		{
-			"mynd": "af",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-af"
-		},
-		{
-			"kennistrengur": "no-leiða-kvk"
+			"kennistrengur": "no-afleiða-kvk"
 		}
 	],
 	"et": {
@@ -41,5 +26,5 @@
 		"mg": ["landbúnaðarhrávöruafleiðurnar", "landbúnaðarhrávöruafleiðurnar", "landbúnaðarhrávöruafleiðunum", "landbúnaðarhrávöruafleiðnanna"]
 	},
 	"kennistrengur": "no-landbúnaðarhrávöruafleiða-kvk",
-	"hash": "cc83296188dffa4b6b83218021f297b9b11ec3771d92664ae8a457065e3d5aa3"
+	"hash": "248d457bf08607f2c88b61a19e08d8ba62f1dabb1aa3ed25ea2d4ff92ac1b2e3"
 }

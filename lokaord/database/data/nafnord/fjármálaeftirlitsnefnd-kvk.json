@@ -4,24 +4,14 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "fjár",
+			"mynd": "fjármála",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-fé-hk"
+			"kennistrengur": "no-fjármál-hk"
 		},
 		{
-			"mynd": "mála",
+			"mynd": "eftirlits",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-mál-hk"
-		},
-		{
-			"mynd": "eftir",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-eftir"
-		},
-		{
-			"mynd": "lits",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-lit-hk-ó"
+			"kennistrengur": "no-eftirlit-hk"
 		},
 		{
 			"kennistrengur": "no-nefnd-kvk"
@@ -36,5 +26,5 @@
 		"mg": ["fjármálaeftirlitsnefndirnar", "fjármálaeftirlitsnefndirnar", "fjármálaeftirlitsnefndunum", "fjármálaeftirlitsnefndanna"]
 	},
 	"kennistrengur": "no-fjármálaeftirlitsnefnd-kvk",
-	"hash": "032b2d79289d77598eb0a721a98d7ed03a8508d57f47173acbb2d5ee76b5c7d4"
+	"hash": "c6d95627bbdbfc2848cf98f63bf49b01bd692e06f63d4fcbc194c0b51ba7cb2a"
 }

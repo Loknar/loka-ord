@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "gervi",
-			"samsetning": "stofn",
-			"kennistrengur": "no-gervi-hk"
-		},
-		{
-			"mynd": "greindar",
+			"mynd": "gervigreindar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-greind-kvk"
+			"kennistrengur": "no-gervigreind-kvk"
 		},
 		{
-			"mynd": "rann",
-			"samsetning": "stofn",
-			"kennistrengur": "no-rann-hk"
-		},
-		{
-			"kennistrengur": "no-sókn-kvk"
+			"kennistrengur": "no-rannsókn-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["gervigreindarrannsóknirnar", "gervigreindarrannsóknirnar", "gervigreindarrannsóknunum", "gervigreindarrannsóknanna"]
 	},
 	"kennistrengur": "no-gervigreindarrannsókn-kvk",
-	"hash": "d2f4b663a0672014bbd6574ed8bfa663920e207532e8496695a648f3a5ad82ac"
+	"hash": "e60a5c5882095327d9a08138bab3cec05c3295215858c60cfce345116f8f963f"
 }

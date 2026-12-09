@@ -4,22 +4,12 @@
 	"kyn": "kk",
 	"samsett": [
 		{
-			"mynd": "gervi",
-			"samsetning": "stofn",
-			"kennistrengur": "no-gervi-hk"
-		},
-		{
-			"mynd": "greindar",
+			"mynd": "gervigreindar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-greind-kvk"
+			"kennistrengur": "no-gervigreind-kvk"
 		},
 		{
-			"mynd": "hug",
-			"samsetning": "stofn",
-			"kennistrengur": "no-hugur-kk"
-		},
-		{
-			"kennistrengur": "no-búnaður-kk"
+			"kennistrengur": "no-hugbúnaður-kk"
 		}
 	],
 	"et": {
@@ -27,5 +17,5 @@
 		"mg": ["gervigreindarhugbúnaðurinn", "gervigreindarhugbúnaðinn", "gervigreindarhugbúnaðinum", "gervigreindarhugbúnaðarins"]
 	},
 	"kennistrengur": "no-gervigreindarhugbúnaður-kk",
-	"hash": "da5c99468d4b4bacbc9c530d1dafffcd501dbea5480b2f86180c02090f5122d1"
+	"hash": "185b4b163f2b62d4743a08f0bac9434e88cf4e6af78e5d046ec9c7ceccfde632"
 }

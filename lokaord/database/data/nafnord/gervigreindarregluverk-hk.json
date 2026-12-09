@@ -4,22 +4,12 @@
 	"kyn": "hk",
 	"samsett": [
 		{
-			"mynd": "gervi",
-			"samsetning": "stofn",
-			"kennistrengur": "no-gervi-hk"
-		},
-		{
-			"mynd": "greindar",
+			"mynd": "gervigreindar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-greind-kvk"
+			"kennistrengur": "no-gervigreind-kvk"
 		},
 		{
-			"mynd": "reglu",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-regla-kvk"
-		},
-		{
-			"kennistrengur": "no-verk-hk"
+			"kennistrengur": "no-regluverk-hk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["gervigreindarregluverkin", "gervigreindarregluverkin", "gervigreindarregluverkunum", "gervigreindarregluverkanna"]
 	},
 	"kennistrengur": "no-gervigreindarregluverk-hk",
-	"hash": "2e1368b5d8fa97f014ae77d0af6432608affa1bee32568d48376aec0d83b9943"
+	"hash": "c4c79fecce4b745adc4b89cd3872abccefed66777658e566fcfffca4c3a06b89"
 }

@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "gervi",
-			"samsetning": "stofn",
-			"kennistrengur": "no-gervi-hk"
-		},
-		{
-			"mynd": "greindar",
+			"mynd": "gervigreindar",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-greind-kvk"
+			"kennistrengur": "no-gervigreind-kvk"
 		},
 		{
-			"mynd": "að",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-að"
-		},
-		{
-			"kennistrengur": "no-ferð-kvk"
+			"kennistrengur": "no-aðferð-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["gervigreindaraðferðirnar", "gervigreindaraðferðirnar", "gervigreindaraðferðunum", "gervigreindaraðferðanna"]
 	},
 	"kennistrengur": "no-gervigreindaraðferð-kvk",
-	"hash": "6dca87268255ceaf2e8d879bd21e25b9ed1628a30ba2586493e62cae50cd7a87"
+	"hash": "e58472fc10999399336d973de3fe16841d4f9a79fd5ba9213eb389cc8e6395d2"
 }

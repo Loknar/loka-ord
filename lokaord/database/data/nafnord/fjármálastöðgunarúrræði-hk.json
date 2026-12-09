@@ -4,14 +4,9 @@
 	"kyn": "hk",
 	"samsett": [
 		{
-			"mynd": "fjár",
+			"mynd": "fjármála",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-fé-hk"
-		},
-		{
-			"mynd": "mála",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-mál-hk"
+			"kennistrengur": "no-fjármál-hk"
 		},
 		{
 			"mynd": "stöðgunar",
@@ -19,12 +14,7 @@
 			"kennistrengur": "no-stöðgun-kvk"
 		},
 		{
-			"mynd": "úr",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-úr"
-		},
-		{
-			"kennistrengur": "no-ræði-hk"
+			"kennistrengur": "no-úrræði-hk"
 		}
 	],
 	"et": {
@@ -36,5 +26,5 @@
 		"mg": ["fjármálastöðgunarúrræðin", "fjármálastöðgunarúrræðin", "fjármálastöðgunarúrræðunum", "fjármálastöðgunarúrræðanna"]
 	},
 	"kennistrengur": "no-fjármálastöðgunarúrræði-hk",
-	"hash": "db73e8f141c65444b7b4ed27b9ce2da6fd7301e305905da0e68be9fbb70b7e26"
+	"hash": "4789cb3bab15835c6df0ee7477e0389750141aeca66a609309d454891b6026e0"
 }
