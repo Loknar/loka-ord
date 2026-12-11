@@ -67,6 +67,10 @@
 	"miðmynd": {
 		"nafnháttur": "yfirstrikast",
 		"sagnbót": "yfirstrikast",
+		"boðháttur": {
+			"et": "yfirstrikastu",
+			"ft": "yfirstrikist"
+		},
 		"persónuleg": {
 			"framsöguháttur": {
 				"nútíð": {
@@ -86,29 +90,6 @@
 				"þátíð": {
 					"et": ["yfirstrikaðist", "yfirstrikaðist", "yfirstrikaðist"],
 					"ft": ["yfirstrikuðumst", "yfirstrikuðust", "yfirstrikuðust"]
-				}
-			}
-		},
-		"ópersónuleg": {
-			"frumlag": "þágufałl",
-			"framsöguháttur": {
-				"nútíð": {
-					"et": ["yfirstrikast", "yfirstrikast", "yfirstrikast"],
-					"ft": ["yfirstrikast", "yfirstrikast", "yfirstrikast"]
-				},
-				"þátíð": {
-					"et": ["yfirstrikaðist", "yfirstrikaðist", "yfirstrikaðist"],
-					"ft": ["yfirstrikaðist", "yfirstrikaðist", "yfirstrikaðist"]
-				}
-			},
-			"viðtengingarháttur": {
-				"nútíð": {
-					"et": ["yfirstrikist", "yfirstrikist", "yfirstrikist"],
-					"ft": ["yfirstrikist", "yfirstrikist", "yfirstrikist"]
-				},
-				"þátíð": {
-					"et": ["yfirstrikaðist", "yfirstrikaðist", "yfirstrikaðist"],
-					"ft": ["yfirstrikaðist", "yfirstrikaðist", "yfirstrikaðist"]
 				}
 			}
 		},
@@ -161,5 +142,5 @@
 		}
 	},
 	"kennistrengur": "so-yfirstrika",
-	"hash": "3f74b7dae299e057c1a6127859c138de77200aa4931095ea3f27dff761931a6d"
+	"hash": "2e873f71c434095de3bba8d28cb766b43ffd7ba2a0d57f6194e4a7cfebf8e43f"
 }

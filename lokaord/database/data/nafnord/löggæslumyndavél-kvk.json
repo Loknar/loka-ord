@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "lög",
-			"samsetning": "stofn",
-			"kennistrengur": "no-lög-hk"
-		},
-		{
-			"mynd": "gæslu",
+			"mynd": "löggæslu",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-gæsla-kvk"
+			"kennistrengur": "no-löggæsla-kvk"
 		},
 		{
-			"mynd": "mynda",
-			"samsetning": "eignarfalls",
-			"kennistrengur": "no-mynd-kvk"
-		},
-		{
-			"kennistrengur": "no-vél-kvk"
+			"kennistrengur": "no-myndavél-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["löggæslumyndavélarnar", "löggæslumyndavélarnar", "löggæslumyndavélunum", "löggæslumyndavélanna"]
 	},
 	"kennistrengur": "no-löggæslumyndavél-kvk",
-	"hash": "c0c6da4b59c75cccfc822f800441755e0d7687d30a6c46856d21800889ceaa55"
+	"hash": "d0549f8044494d5e38573be07b51d96248fff0db0bf95347b8ebc8be27b85c8b"
 }

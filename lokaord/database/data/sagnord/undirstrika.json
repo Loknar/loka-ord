@@ -67,6 +67,10 @@
 	"miðmynd": {
 		"nafnháttur": "undirstrikast",
 		"sagnbót": "undirstrikast",
+		"boðháttur": {
+			"et": "undirstrikastu",
+			"ft": "undirstrikist"
+		},
 		"persónuleg": {
 			"framsöguháttur": {
 				"nútíð": {
@@ -86,29 +90,6 @@
 				"þátíð": {
 					"et": ["undirstrikaðist", "undirstrikaðist", "undirstrikaðist"],
 					"ft": ["undirstrikuðumst", "undirstrikuðust", "undirstrikuðust"]
-				}
-			}
-		},
-		"ópersónuleg": {
-			"frumlag": "þágufałl",
-			"framsöguháttur": {
-				"nútíð": {
-					"et": ["undirstrikast", "undirstrikast", "undirstrikast"],
-					"ft": ["undirstrikast", "undirstrikast", "undirstrikast"]
-				},
-				"þátíð": {
-					"et": ["undirstrikaðist", "undirstrikaðist", "undirstrikaðist"],
-					"ft": ["undirstrikaðist", "undirstrikaðist", "undirstrikaðist"]
-				}
-			},
-			"viðtengingarháttur": {
-				"nútíð": {
-					"et": ["undirstrikist", "undirstrikist", "undirstrikist"],
-					"ft": ["undirstrikist", "undirstrikist", "undirstrikist"]
-				},
-				"þátíð": {
-					"et": ["undirstrikaðist", "undirstrikaðist", "undirstrikaðist"],
-					"ft": ["undirstrikaðist", "undirstrikaðist", "undirstrikaðist"]
 				}
 			}
 		},
@@ -161,5 +142,5 @@
 		}
 	},
 	"kennistrengur": "so-undirstrika",
-	"hash": "fec32a537d3e8322e998f974815e32bc13231a6f2831521f0de8a323f8afb0d9"
+	"hash": "9a7ddf8878d96a144a26a641c0083854940dbcb4f12ea61b842d7c30260d447c"
 }

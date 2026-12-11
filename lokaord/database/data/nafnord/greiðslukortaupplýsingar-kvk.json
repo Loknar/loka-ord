@@ -1,0 +1,22 @@
+{
+	"orð": "greiðslukortaupplýsingar",
+	"flokkur": "nafnorð",
+	"kyn": "kvk",
+	"samsett": [
+		{
+			"mynd": "greiðslukorta",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-greiðslukort-hk"
+		},
+		{
+			"beygingar": ["ft"],
+			"kennistrengur": "no-upplýsing-kvk"
+		}
+	],
+	"ft": {
+		"ág": ["greiðslukortaupplýsingar", "greiðslukortaupplýsingar", "greiðslukortaupplýsingum", "greiðslukortaupplýsinga"],
+		"mg": ["greiðslukortaupplýsingarnar", "greiðslukortaupplýsingarnar", "greiðslukortaupplýsingunum", "greiðslukortaupplýsinganna"]
+	},
+	"kennistrengur": "no-greiðslukortaupplýsingar-kvk",
+	"hash": "fa66cd0bf6c1c7537a9801ba4cea7d2faa610e407e948e5ab138cdeb4d0a45d3"
+}

@@ -2,6 +2,16 @@
 	"orð": "stroka",
 	"flokkur": "nafnorð",
 	"kyn": "kvk",
+	"samsett": [
+		{
+			"mynd": "strok",
+			"samsetning": "stofn",
+			"kennistrengur": "so-stroka"
+		},
+		{
+			"kennistrengur": "no-a-kvk-ó"
+		}
+	],
 	"et": {
 		"ág": ["stroka", "stroku", "stroku", "stroku"],
 		"mg": ["strokan", "strokuna", "strokunni", "strokunnar"]
@@ -11,5 +21,5 @@
 		"mg": ["strokurnar", "strokurnar", "strokunum", "strokanna"]
 	},
 	"kennistrengur": "no-stroka-kvk",
-	"hash": "5aa81661b7cabf5169a9613eea840934f2c6b85307bcac6b0c253693cc662cad"
+	"hash": "949bcb2e87c2eb6ba912078956eeb95327cde1ac3d44571973d0652b90b6d889"
 }

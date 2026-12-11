@@ -1,6 +1,16 @@
 {
 	"orð": "strika",
 	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "strik",
+			"samsetning": "stofn",
+			"kennistrengur": "no-strik-hk"
+		},
+		{
+			"kennistrengur": "so-a-ó"
+		}
+	],
 	"germynd": {
 		"nafnháttur": "strika",
 		"sagnbót": "strikað",
@@ -57,6 +67,10 @@
 	"miðmynd": {
 		"nafnháttur": "strikast",
 		"sagnbót": "strikast",
+		"boðháttur": {
+			"et": "strikastu",
+			"ft": "strikist"
+		},
 		"persónuleg": {
 			"framsöguháttur": {
 				"nútíð": {
@@ -76,29 +90,6 @@
 				"þátíð": {
 					"et": ["strikaðist", "strikaðist", "strikaðist"],
 					"ft": ["strikuðumst", "strikuðust", "strikuðust"]
-				}
-			}
-		},
-		"ópersónuleg": {
-			"frumlag": "þágufałl",
-			"framsöguháttur": {
-				"nútíð": {
-					"et": ["strikast", "strikast", "strikast"],
-					"ft": ["strikast", "strikast", "strikast"]
-				},
-				"þátíð": {
-					"et": ["strikaðist", "strikaðist", "strikaðist"],
-					"ft": ["strikaðist", "strikaðist", "strikaðist"]
-				}
-			},
-			"viðtengingarháttur": {
-				"nútíð": {
-					"et": ["strikist", "strikist", "strikist"],
-					"ft": ["strikist", "strikist", "strikist"]
-				},
-				"þátíð": {
-					"et": ["strikaðist", "strikaðist", "strikaðist"],
-					"ft": ["strikaðist", "strikaðist", "strikaðist"]
 				}
 			}
 		},
@@ -151,5 +142,5 @@
 		}
 	},
 	"kennistrengur": "so-strika",
-	"hash": "414f4f286aa5c4b660c250e3e7357fd3f5504a102e1d6b61be8241d2b310475f"
+	"hash": "f99921d675b301d0e570a2d82fba25d170a6e1438512fbefc3ab59d0e09d4918"
 }
