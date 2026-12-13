@@ -1,0 +1,87 @@
+{
+	"orð": "gildna",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "gildn",
+			"samsetning": "bandstafs",
+			"kennistrengur": "lo-gildur"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "gildna",
+		"sagnbót": "gildnað",
+		"boðháttur": {
+			"stýfður": "gildna",
+			"et": "gildnaðu",
+			"ft": "gildnið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["gildna", "gildnar", "gildnar"],
+					"ft": ["gildnum", "gildnið", "gildna"]
+				},
+				"þátíð": {
+					"et": ["gildnaði", "gildnaðir", "gildnaði"],
+					"ft": ["gildnuðum", "gildnuðuð", "gildnuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["gildni", "gildnir", "gildni"],
+					"ft": ["gildnum", "gildnið", "gildni"]
+				},
+				"þátíð": {
+					"et": ["gildnaði", "gildnaðir", "gildnaði"],
+					"ft": ["gildnuðum", "gildnuðuð", "gildnuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "gildnarðu",
+					"ft": "gildniði"
+				},
+				"þátíð": {
+					"et": "gildnaðirðu",
+					"ft": "gildnuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "gildnirðu",
+					"ft": "gildniði"
+				},
+				"þátíð": {
+					"et": "gildnaðirðu",
+					"ft": "gildnuðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "gildnandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["gildnaður", "gildnaðan", "gildnuðum", "gildnaðs"],
+					"kvk": ["gildnuð", "gildnaða", "gildnaðri", "gildnaðrar"],
+					"hk": ["gildnað", "gildnað", "gildnuðu", "gildnaðs"]
+				},
+				"ft": {
+					"kk": ["gildnaðir", "gildnaða", "gildnuðum", "gildnaðra"],
+					"kvk": ["gildnaðar", "gildnaðar", "gildnuðum", "gildnaðra"],
+					"hk": ["gildnuð", "gildnuð", "gildnuðum", "gildnaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-gildna",
+	"hash": "4ca98bebebcc854d0930c57ede95cd84ad446d97e399a3fdfa4fb40980469217"
+}
