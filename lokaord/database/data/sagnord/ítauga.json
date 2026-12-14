@@ -1,0 +1,92 @@
+{
+	"orð": "ítauga",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "í",
+			"samsetning": "stofn",
+			"kennistrengur": "smáo.fs-í"
+		},
+		{
+			"mynd": "taug",
+			"samsetning": "stofn",
+			"kennistrengur": "no-taug-kvk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "ítauga",
+		"sagnbót": "ítaugað",
+		"boðháttur": {
+			"stýfður": "ítauga",
+			"et": "ítaugaðu",
+			"ft": "ítaugið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["ítauga", "ítaugar", "ítaugar"],
+					"ft": ["ítaugum", "ítaugið", "ítauga"]
+				},
+				"þátíð": {
+					"et": ["ítaugaði", "ítaugaðir", "ítaugaði"],
+					"ft": ["ítauguðum", "ítauguðuð", "ítauguðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["ítaugi", "ítaugir", "ítaugi"],
+					"ft": ["ítaugum", "ítaugið", "ítaugi"]
+				},
+				"þátíð": {
+					"et": ["ítaugaði", "ítaugaðir", "ítaugaði"],
+					"ft": ["ítauguðum", "ítauguðuð", "ítauguðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "ítaugarðu",
+					"ft": "ítaugiði"
+				},
+				"þátíð": {
+					"et": "ítaugaðirðu",
+					"ft": "ítauguðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "ítaugirðu",
+					"ft": "ítaugiði"
+				},
+				"þátíð": {
+					"et": "ítaugaðirðu",
+					"ft": "ítauguðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "ítaugandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["ítaugaður", "ítaugaðan", "ítauguðum", "ítaugaðs"],
+					"kvk": ["ítauguð", "ítaugaða", "ítaugaðri", "ítaugaðrar"],
+					"hk": ["ítaugað", "ítaugað", "ítauguðu", "ítaugaðs"]
+				},
+				"ft": {
+					"kk": ["ítaugaðir", "ítaugaða", "ítauguðum", "ítaugaðra"],
+					"kvk": ["ítaugaðar", "ítaugaðar", "ítauguðum", "ítaugaðra"],
+					"hk": ["ítauguð", "ítauguð", "ítauguðum", "ítaugaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-ítauga",
+	"hash": "22cb082b263f6eee06e73a5618c234b20bc85e236d432d987a738d880bebd918"
+}

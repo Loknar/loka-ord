@@ -1,0 +1,30 @@
+{
+	"orð": "lendamænutaug",
+	"flokkur": "nafnorð",
+	"kyn": "kvk",
+	"samsett": [
+		{
+			"mynd": "lenda",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-lend-kvk"
+		},
+		{
+			"mynd": "mænu",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-mæna-kvk"
+		},
+		{
+			"kennistrengur": "no-taug-kvk"
+		}
+	],
+	"et": {
+		"ág": ["lendamænutaug", "lendamænutaug", "lendamænutaug", "lendamænutaugar"],
+		"mg": ["lendamænutaugin", "lendamænutaugina", "lendamænutauginni", "lendamænutaugarinnar"]
+	},
+	"ft": {
+		"ág": ["lendamænutaugar", "lendamænutaugar", "lendamænutaugum", "lendamænutauga"],
+		"mg": ["lendamænutaugarnar", "lendamænutaugarnar", "lendamænutaugunum", "lendamænutauganna"]
+	},
+	"kennistrengur": "no-lendamænutaug-kvk",
+	"hash": "c02cc6418f63577619375f76ba872d1f41167b94ab2c9ddf3b936181a9b32683"
+}
