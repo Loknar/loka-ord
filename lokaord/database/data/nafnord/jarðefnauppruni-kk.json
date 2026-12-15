@@ -4,23 +4,12 @@
 	"kyn": "kk",
 	"samsett": [
 		{
-			"mynd": "jarð",
-			"samsetning": "stofn",
-			"kennistrengur": "no-jörð-kvk"
-		},
-		{
-			"mynd": "efna",
+			"mynd": "jarðefna",
 			"samsetning": "eignarfalls",
-			"kennistrengur": "no-efni-hk"
+			"kennistrengur": "no-jarðefni-hk"
 		},
 		{
-			"mynd": "upp",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-upp"
-		},
-		{
-			"beygingar": ["et"],
-			"kennistrengur": "no-runi-kk"
+			"kennistrengur": "no-uppruni-kk"
 		}
 	],
 	"et": {
@@ -28,5 +17,5 @@
 		"mg": ["jarðefnauppruninn", "jarðefnaupprunann", "jarðefnaupprunanum", "jarðefnaupprunans"]
 	},
 	"kennistrengur": "no-jarðefnauppruni-kk",
-	"hash": "182a69f4adcb368ecfbc747ab25d81a71a0547d6f4dd9e8f0af465520ec3be05"
+	"hash": "71f15af97c1560541cb948b33c65be3424bf1800f7bc0deed7a3abd0326329d9"
 }
