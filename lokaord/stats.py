@@ -65,6 +65,12 @@ def get_words_count():
 			'samsett': db.Session.query(isl.Ord).filter_by(
 				Ordflokkur=isl.Ordflokkar.Lysingarord, Samsett=True
 			).count(),
+			'óbeygjanleg_kjarna': db.Session.query(isl.Ord).filter_by(
+				Ordflokkur=isl.Ordflokkar.Lysingarord, Obeygjanlegt=True, Samsett=False
+			).count(),
+			'óbeygjanleg_samsett': db.Session.query(isl.Ord).filter_by(
+				Ordflokkur=isl.Ordflokkar.Lysingarord, Obeygjanlegt=True, Samsett=True
+			).count(),
 			'óbeygjanleg': db.Session.query(isl.Ord).filter_by(
 				Ordflokkur=isl.Ordflokkar.Lysingarord, Obeygjanlegt=True
 			).count(),
@@ -446,17 +452,18 @@ def get_words_count_markdown_table():
 	'''
 	data = get_words_count()
 	md_table = (
-		'|   | ó.l | kk | kvk | hk | kjarna orð | kk | kvk | hk | samsett orð | Alls |\n'
-		'| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n'
-		'| **Nafnorð**     |   | {no_kk} | {no_kvk} | {no_hk} | {no_k} | {no_s_kk} | {no_s_kvk} |'
+		'|   | kk | kvk | hk | kjarna orð | kk | kvk | hk | samsett orð | Alls |\n'
+		'| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n'
+		'| **Nafnorð**     | {no_kk} | {no_kvk} | {no_hk} | {no_k} | {no_s_kk} | {no_s_kvk} |'
 		' {no_s_hk} | {no_s} | **{no_a}** |\n'
-		'| **Lýsingarorð** | {lo_obl} |   |   |   | {lo_k} |   |   |   | {lo_s} | **{lo_a}** |\n'
-		'| **Sagnorð**     |   |   |   |   | {so_k} |   |   |   | {so_s} | **{so_a}** |\n'
-		'| **Töluorð**     |   |   |   |   | {to_k} |   |   |   | {to_s} | **{to_a}** |\n'
-		'| **Greinir**     |   |   |   |   | {gr_k} |   |   |   | {gr_s} | **{gr_a}** |\n'
-		'| **Fornöfn**     |   |   |   |   | {fn_k} |   |   |   | {fn_s} | **{fn_a}** |\n'
-		'| **Smáorð**      |   |   |   |   | {smo_a_k} |   |   |   | {smo_a_s} | **{smo_a}** |\n'
-		'| **Alls** |   |   |   |   | **{a_1_k}** |   |   |   | **{a_1_s}** | **{a_1_a}** |\n'
+		'| **Sagnorð**     |   |   |   | {so_k} |   |   |   | {so_s} | **{so_a}** |\n'
+		'| **Lýsingarorð** | **( ó.l. :** | {lo_obl_k} **)** |   | {lo_k} | **( ó.l. :** |'
+		' {lo_obl_s} **)** |   | {lo_s} | **{lo_a}** |\n'
+		'| **Töluorð**     |   |   |   | {to_k} |   |   |   | {to_s} | **{to_a}** |\n'
+		'| **Greinir**     |   |   |   | {gr_k} |   |   |   | {gr_s} | **{gr_a}** |\n'
+		'| **Fornöfn**     |   |   |   | {fn_k} |   |   |   | {fn_s} | **{fn_a}** |\n'
+		'| **Smáorð**      |   |   |   | {smo_a_k} |   |   |   | {smo_a_s} | **{smo_a}** |\n'
+		'| **Alls** |   |   |   | **{a_1_k}** |   |   |   | **{a_1_s}** | **{a_1_a}** |\n'
 		'\n'
 		'| Sérnöfn | kk | kvk | hk | kjarna orð | kk | kvk | hk | samsett orð | Alls |\n'
 		'| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n'
@@ -485,7 +492,8 @@ def get_words_count_markdown_table():
 		no_s_hk=data['nafnorð']['kyn-samsett']['hk'],
 		no_s=data['nafnorð']['samsett'],
 		no_a=data['nafnorð']['samtals'],
-		lo_obl=data['lýsingarorð']['óbeygjanleg'],
+		lo_obl_k=data['lýsingarorð']['óbeygjanleg_kjarna'],
+		lo_obl_s=data['lýsingarorð']['óbeygjanleg_samsett'],
 		lo_k=data['lýsingarorð']['kjarnaorð'],
 		lo_s=data['lýsingarorð']['samsett'],
 		lo_a=data['lýsingarorð']['samtals'],
