@@ -457,8 +457,8 @@ def get_words_count_markdown_table():
 		'| **Nafnorð**     | {no_kk} | {no_kvk} | {no_hk} | {no_k} | {no_s_kk} | {no_s_kvk} |'
 		' {no_s_hk} | {no_s} | **{no_a}** |\n'
 		'| **Sagnorð**     |   |   |   | {so_k} |   |   |   | {so_s} | **{so_a}** |\n'
-		'| **Lýsingarorð** | **( ó.l.** | {lo_obl_k} **)** |   | {lo_k} | **( ó.l.** |'
-		' {lo_obl_s} **)** |   | {lo_s} | **{lo_a}** |\n'
+		'| **Lýsingarorð** | **( ó.l.** | {lo_obl_k} **)**`*` |   | {lo_k} | **( ó.l.** |'
+		' {lo_obl_s} **)**`*` |   | {lo_s} | **{lo_a}** |\n'
 		'| **Töluorð**     |   |   |   | {to_k} |   |   |   | {to_s} | **{to_a}** |\n'
 		'| **Greinir**     |   |   |   | {gr_k} |   |   |   | {gr_s} | **{gr_a}** |\n'
 		'| **Fornöfn**     |   |   |   | {fn_k} |   |   |   | {fn_s} | **{fn_a}** |\n'
@@ -481,7 +481,10 @@ def get_words_count_markdown_table():
 		'**Samtals:** {a_3_a} orð.  \n'
 		'Orðmyndir: {om_a}\n'
 		'\n'
-		'{skamm} skammstafanir.'
+		'{skamm} skammstafanir.\n'
+		'\n'
+		'`*` *Tölur innan sviga í línu lýsingarorða tákna fjölda óbeygjanlegra lýsingarorða (ó.l.)'
+		' og eru innifaldar í viðkomandi heildartölum.*'
 	).format(
 		no_kk=data['nafnorð']['kyn-kjarnaorð']['kk'],  # fyrri tafla
 		no_kvk=data['nafnorð']['kyn-kjarnaorð']['kvk'],
