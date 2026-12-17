@@ -1,0 +1,118 @@
+{
+	"orð": "vinga",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "ving",
+			"samsetning": "bandstafs",
+			"kennistrengur": "no-vinur-kk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "vinga",
+		"sagnbót": "vingað",
+		"boðháttur": {
+			"stýfður": "vinga",
+			"et": "vingaðu",
+			"ft": "vingið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["vinga", "vingar", "vingar"],
+					"ft": ["vingum", "vingið", "vinga"]
+				},
+				"þátíð": {
+					"et": ["vingaði", "vingaðir", "vingaði"],
+					"ft": ["vinguðum", "vinguðuð", "vinguðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["vingi", "vingir", "vingi"],
+					"ft": ["vingum", "vingið", "vingi"]
+				},
+				"þátíð": {
+					"et": ["vingaði", "vingaðir", "vingaði"],
+					"ft": ["vinguðum", "vinguðuð", "vinguðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "vingarðu",
+					"ft": "vingiði"
+				},
+				"þátíð": {
+					"et": "vingaðirðu",
+					"ft": "vinguðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "vingirðu",
+					"ft": "vingiði"
+				},
+				"þátíð": {
+					"et": "vingaðirðu",
+					"ft": "vinguðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "vingast",
+		"sagnbót": "vingast",
+		"boðháttur": {
+			"et": "vingastu",
+			"ft": "vingist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["vingast", "vingast", "vingast"],
+					"ft": ["vingumst", "vingist", "vingast"]
+				},
+				"þátíð": {
+					"et": ["vingaðist", "vingaðist", "vingaðist"],
+					"ft": ["vinguðumst", "vinguðust", "vinguðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["vingist", "vingist", "vingist"],
+					"ft": ["vingumst", "vingist", "vingist"]
+				},
+				"þátíð": {
+					"et": ["vingaðist", "vingaðist", "vingaðist"],
+					"ft": ["vinguðumst", "vinguðust", "vinguðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "vingastu"
+				},
+				"þátíð": {
+					"et": "vingaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "vingistu"
+				},
+				"þátíð": {
+					"et": "vingaðistu"
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-vinga",
+	"hash": "000b788d78165d6126051cd1eae67e10efb8501d00cd19b147f5705155356fd0"
+}

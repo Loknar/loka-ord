@@ -1,0 +1,82 @@
+{
+	"orð": "skuldviss",
+	"flokkur": "lýsingarorð",
+	"samsett": [
+		{
+			"mynd": "skuld",
+			"samsetning": "stofn",
+			"kennistrengur": "no-skuld-kvk"
+		},
+		{
+			"kennistrengur": "lo-viss"
+		}
+	],
+	"frumstig": {
+		"sb": {
+			"et": {
+				"kk": ["skuldviss", "skuldvissan", "skuldvissum", "skuldviss"],
+				"kvk": ["skuldviss", "skuldvissa", "skuldvissri", "skuldvissrar"],
+				"hk": ["skuldvisst", "skuldvisst", "skuldvissu", "skuldviss"]
+			},
+			"ft": {
+				"kk": ["skuldvissir", "skuldvissa", "skuldvissum", "skuldvissra"],
+				"kvk": ["skuldvissar", "skuldvissar", "skuldvissum", "skuldvissra"],
+				"hk": ["skuldviss", "skuldviss", "skuldvissum", "skuldvissra"]
+			}
+		},
+		"vb": {
+			"et": {
+				"kk": ["skuldvissi", "skuldvissa", "skuldvissa", "skuldvissa"],
+				"kvk": ["skuldvissa", "skuldvissu", "skuldvissu", "skuldvissu"],
+				"hk": ["skuldvissa", "skuldvissa", "skuldvissa", "skuldvissa"]
+			},
+			"ft": {
+				"kk": ["skuldvissu", "skuldvissu", "skuldvissu", "skuldvissu"],
+				"kvk": ["skuldvissu", "skuldvissu", "skuldvissu", "skuldvissu"],
+				"hk": ["skuldvissu", "skuldvissu", "skuldvissu", "skuldvissu"]
+			}
+		}
+	},
+	"miðstig": {
+		"vb": {
+			"et": {
+				"kk": ["skuldvissari", "skuldvissari", "skuldvissari", "skuldvissari"],
+				"kvk": ["skuldvissari", "skuldvissari", "skuldvissari", "skuldvissari"],
+				"hk": ["skuldvissara", "skuldvissara", "skuldvissara", "skuldvissara"]
+			},
+			"ft": {
+				"kk": ["skuldvissari", "skuldvissari", "skuldvissari", "skuldvissari"],
+				"kvk": ["skuldvissari", "skuldvissari", "skuldvissari", "skuldvissari"],
+				"hk": ["skuldvissari", "skuldvissari", "skuldvissari", "skuldvissari"]
+			}
+		}
+	},
+	"efstastig": {
+		"sb": {
+			"et": {
+				"kk": ["skuldvissastur", "skuldvissastan", "skuldvissustum", "skuldvissasts"],
+				"kvk": ["skuldvissust", "skuldvissasta", "skuldvissastri", "skuldvissastrar"],
+				"hk": ["skuldvissast", "skuldvissast", "skuldvissustu", "skuldvissasts"]
+			},
+			"ft": {
+				"kk": ["skuldvissastir", "skuldvissasta", "skuldvissustum", "skuldvissastra"],
+				"kvk": ["skuldvissastar", "skuldvissastar", "skuldvissustum", "skuldvissastra"],
+				"hk": ["skuldvissust", "skuldvissust", "skuldvissustum", "skuldvissastra"]
+			}
+		},
+		"vb": {
+			"et": {
+				"kk": ["skuldvissasti", "skuldvissasta", "skuldvissasta", "skuldvissasta"],
+				"kvk": ["skuldvissasta", "skuldvissustu", "skuldvissustu", "skuldvissustu"],
+				"hk": ["skuldvissasta", "skuldvissasta", "skuldvissasta", "skuldvissasta"]
+			},
+			"ft": {
+				"kk": ["skuldvissustu", "skuldvissustu", "skuldvissustu", "skuldvissustu"],
+				"kvk": ["skuldvissustu", "skuldvissustu", "skuldvissustu", "skuldvissustu"],
+				"hk": ["skuldvissustu", "skuldvissustu", "skuldvissustu", "skuldvissustu"]
+			}
+		}
+	},
+	"kennistrengur": "lo-skuldviss",
+	"hash": "98c2ac9491cd51ff94b76aa1137aee308e75d692267560efff5eacb6515e9e38"
+}
