@@ -1,0 +1,99 @@
+{
+	"orð": "margtelja",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "marg",
+			"samsetning": "stofn",
+			"kennistrengur": "lo-margur"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur"],
+			"kennistrengur": "so-telja"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "margtelja",
+		"sagnbót": "margtalið",
+		"boðháttur": {
+			"stýfður": "margtel",
+			"et": "margteldu",
+			"ft": "margteljið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["margtel", "margtelur", "margtelur"],
+					"ft": ["margteljum", "margteljið", "margtelja"]
+				},
+				"þátíð": {
+					"et": ["margtaldi", "margtaldir", "margtaldi"],
+					"ft": ["margtöldum", "margtölduð", "margtöldu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["margtelji", "margteljir", "margtelji"],
+					"ft": ["margteljum", "margteljið", "margtelji"]
+				},
+				"þátíð": {
+					"et": ["margteldi", "margteldir", "margteldi"],
+					"ft": ["margteldum", "margtelduð", "margteldu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "margtelurðu",
+					"ft": "margteljiði"
+				},
+				"þátíð": {
+					"et": "margtaldirðu",
+					"ft": "margtölduði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "margteljirðu",
+					"ft": "margteljiði"
+				},
+				"þátíð": {
+					"et": "margteldirðu",
+					"ft": "margtelduði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "margteljandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["margtalinn", "margtalinn", "margtöldum", "margtalins"],
+					"kvk": ["margtalin", "margtalda", "margtaldri", "margtaldrar"],
+					"hk": ["margtalið", "margtalið", "margtöldu", "margtalins"]
+				},
+				"ft": {
+					"kk": ["margtaldir", "margtalda", "margtöldum", "margtalinna"],
+					"kvk": ["margtaldar", "margtaldar", "margtöldum", "margtalinna"],
+					"hk": ["margtalin", "margtalin", "margtöldum", "margtalinna"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["margtaldi", "margtalda", "margtalda", "margtalda"],
+					"kvk": ["margtalda", "margtöldu", "margtöldu", "margtöldu"],
+					"hk": ["margtalda", "margtalda", "margtalda", "margtalda"]
+				},
+				"ft": {
+					"kk": ["margtöldu", "margtöldu", "margtöldu", "margtöldu"],
+					"kvk": ["margtöldu", "margtöldu", "margtöldu", "margtöldu"],
+					"hk": ["margtöldu", "margtöldu", "margtöldu", "margtöldu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-margtelja",
+	"hash": "9c864d866e3fff9288efe7d883ba40044f881e0e47c2541b1265da6df547df63"
+}
