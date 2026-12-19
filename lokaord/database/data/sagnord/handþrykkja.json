@@ -1,0 +1,142 @@
+{
+	"orð": "handþrykkja",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "hand",
+			"samsetning": "stofn",
+			"kennistrengur": "no-hönd-kvk"
+		},
+		{
+			"kennistrengur": "so-þrykkja"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "handþrykkja",
+		"sagnbót": "handþrykkt",
+		"boðháttur": {
+			"stýfður": "handþrykk",
+			"et": "handþrykktu",
+			"ft": "handþrykkið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["handþrykki", "handþrykkir", "handþrykkir"],
+					"ft": ["handþrykkjum", "handþrykkið", "handþrykkja"]
+				},
+				"þátíð": {
+					"et": ["handþrykkti", "handþrykktir", "handþrykkti"],
+					"ft": ["handþrykktum", "handþrykktuð", "handþrykktu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["handþrykki", "handþrykkir", "handþrykki"],
+					"ft": ["handþrykkjum", "handþrykkið", "handþrykki"]
+				},
+				"þátíð": {
+					"et": ["handþrykkti", "handþrykktir", "handþrykkti"],
+					"ft": ["handþrykktum", "handþrykktuð", "handþrykktu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "handþrykkirðu",
+					"ft": "handþrykkiði"
+				},
+				"þátíð": {
+					"et": "handþrykktirðu",
+					"ft": "handþrykktuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "handþrykkirðu",
+					"ft": "handþrykkiði"
+				},
+				"þátíð": {
+					"et": "handþrykktirðu",
+					"ft": "handþrykktuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "handþrykkjast",
+		"sagnbót": "handþrykkst",
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["handþrykkist", "handþrykkist", "handþrykkist"],
+					"ft": ["handþrykkjumst", "handþrykkist", "handþrykkjast"]
+				},
+				"þátíð": {
+					"et": ["handþrykktist", "handþrykktist", "handþrykktist"],
+					"ft": ["handþrykktumst", "handþrykktust", "handþrykktust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["handþrykkist", "handþrykkist", "handþrykkist"],
+					"ft": ["handþrykkjumst", "handþrykkist", "handþrykkist"]
+				},
+				"þátíð": {
+					"et": ["handþrykktist", "handþrykktist", "handþrykktist"],
+					"ft": ["handþrykktumst", "handþrykktust", "handþrykktust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "handþrykkistu"
+				},
+				"þátíð": {
+					"et": "handþrykktistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "handþrykkistu"
+				},
+				"þátíð": {
+					"et": "handþrykktistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "handþrykkjandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["handþrykktur", "handþrykktan", "handþrykktum", "handþrykkts"],
+					"kvk": ["handþrykkt", "handþrykkta", "handþrykktri", "handþrykktrar"],
+					"hk": ["handþrykkt", "handþrykkt", "handþrykktu", "handþrykkts"]
+				},
+				"ft": {
+					"kk": ["handþrykktir", "handþrykkta", "handþrykktum", "handþrykktra"],
+					"kvk": ["handþrykktar", "handþrykktar", "handþrykktum", "handþrykktra"],
+					"hk": ["handþrykkt", "handþrykkt", "handþrykktum", "handþrykktra"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["handþrykkti", "handþrykkta", "handþrykkta", "handþrykkta"],
+					"kvk": ["handþrykkta", "handþrykktu", "handþrykktu", "handþrykktu"],
+					"hk": ["handþrykkta", "handþrykkta", "handþrykkta", "handþrykkta"]
+				},
+				"ft": {
+					"kk": ["handþrykktu", "handþrykktu", "handþrykktu", "handþrykktu"],
+					"kvk": ["handþrykktu", "handþrykktu", "handþrykktu", "handþrykktu"],
+					"hk": ["handþrykktu", "handþrykktu", "handþrykktu", "handþrykktu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-handþrykkja",
+	"hash": "0f24c88a2030661067be05d7847ecaec85c6ce43c4bd25bf535ad69e6437fc84"
+}

@@ -1,0 +1,99 @@
+{
+	"orð": "einstaklingssníða",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "einstaklings",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-einstaklingur-kk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur"],
+			"kennistrengur": "so-sníða"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "einstaklingssníða",
+		"sagnbót": "einstaklingssniðið",
+		"boðháttur": {
+			"stýfður": "einstaklingssníð",
+			"et": "einstaklingssníddu",
+			"ft": "einstaklingssníðið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["einstaklingssníð", "einstaklingssníður", "einstaklingssníður"],
+					"ft": ["einstaklingssníðum", "einstaklingssníðið", "einstaklingssníða"]
+				},
+				"þátíð": {
+					"et": ["einstaklingssneið", "einstaklingssneiðst", "einstaklingssneið"],
+					"ft": ["einstaklingssniðum", "einstaklingssniðuð", "einstaklingssniðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["einstaklingssníði", "einstaklingssníðir", "einstaklingssníði"],
+					"ft": ["einstaklingssníðum", "einstaklingssníðið", "einstaklingssníði"]
+				},
+				"þátíð": {
+					"et": ["einstaklingssniði", "einstaklingssniðir", "einstaklingssniði"],
+					"ft": ["einstaklingssniðum", "einstaklingssniðuð", "einstaklingssniðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "einstaklingssníðurðu",
+					"ft": "einstaklingssníðiði"
+				},
+				"þátíð": {
+					"et": "einstaklingssneiðstu",
+					"ft": "einstaklingssniðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "einstaklingssníðirðu",
+					"ft": "einstaklingssníðiði"
+				},
+				"þátíð": {
+					"et": "einstaklingssniðirðu",
+					"ft": "einstaklingssniðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "einstaklingssníðandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["einstaklingssniðinn", "einstaklingssniðinn", "einstaklingssniðnum", "einstaklingssniðins"],
+					"kvk": ["einstaklingssniðin", "einstaklingssniðna", "einstaklingssniðinni", "einstaklingssniðinnar"],
+					"hk": ["einstaklingssniðið", "einstaklingssniðið", "einstaklingssniðnu", "einstaklingssniðins"]
+				},
+				"ft": {
+					"kk": ["einstaklingssniðnir", "einstaklingssniðna", "einstaklingssniðnum", "einstaklingssniðinna"],
+					"kvk": ["einstaklingssniðnar", "einstaklingssniðnar", "einstaklingssniðnum", "einstaklingssniðinna"],
+					"hk": ["einstaklingssniðin", "einstaklingssniðin", "einstaklingssniðnum", "einstaklingssniðinna"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["einstaklingssniðni", "einstaklingssniðna", "einstaklingssniðna", "einstaklingssniðna"],
+					"kvk": ["einstaklingssniðna", "einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu"],
+					"hk": ["einstaklingssniðna", "einstaklingssniðna", "einstaklingssniðna", "einstaklingssniðna"]
+				},
+				"ft": {
+					"kk": ["einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu"],
+					"kvk": ["einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu"],
+					"hk": ["einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu", "einstaklingssniðnu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-einstaklingssníða",
+	"hash": "8c9bbc7d7b98e7b9df39901da6d7e04e10638ae3876cdf06173fb5bd87cf6da8"
+}

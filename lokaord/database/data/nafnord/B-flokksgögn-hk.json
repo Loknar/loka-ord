@@ -1,0 +1,22 @@
+{
+	"orð": "B-flokksgögn",
+	"flokkur": "nafnorð",
+	"kyn": "hk",
+	"samsett": [
+		{
+			"mynd": "B-flokks",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-B-flokkur-kk"
+		},
+		{
+			"beygingar": ["ft"],
+			"kennistrengur": "no-gagn-hk"
+		}
+	],
+	"ft": {
+		"ág": ["B-flokksgögn", "B-flokksgögn", "B-flokksgögnum", "B-flokksgagna"],
+		"mg": ["B-flokksgögnin", "B-flokksgögnin", "B-flokksgögnunum", "B-flokksgagnanna"]
+	},
+	"kennistrengur": "no-B-flokksgögn-hk",
+	"hash": "30784f669936dc72536a40909bf438526e3d06ce9f370d8fad75b66c82094e58"
+}

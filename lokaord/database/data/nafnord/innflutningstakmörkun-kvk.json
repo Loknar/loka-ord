@@ -4,22 +4,12 @@
 	"kyn": "kvk",
 	"samsett": [
 		{
-			"mynd": "inn",
-			"samsetning": "stofn",
-			"kennistrengur": "smáo.fs-inn"
+			"mynd": "innflutnings",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-innflutningur-kk"
 		},
 		{
-			"mynd": "flutnings",
-			"samsetning": "stofn",
-			"kennistrengur": "no-flutningur-kk"
-		},
-		{
-			"mynd": "tak",
-			"samsetning": "stofn",
-			"kennistrengur": "no-tak-hk"
-		},
-		{
-			"kennistrengur": "no-mörkun-kvk"
+			"kennistrengur": "no-takmörkun-kvk"
 		}
 	],
 	"et": {
@@ -31,5 +21,5 @@
 		"mg": ["innflutningstakmarkanirnar", "innflutningstakmarkanirnar", "innflutningstakmörkununum", "innflutningstakmarkananna"]
 	},
 	"kennistrengur": "no-innflutningstakmörkun-kvk",
-	"hash": "6d42a30146c2172a9338cdb7521c7ef5ba41b4e2abb20325a1542d5c219722ea"
+	"hash": "334e12031f66ae5bf3e7f236886634df4fee9253492b28b29d83d9e80b42cd63"
 }
