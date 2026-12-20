@@ -1,0 +1,96 @@
+{
+	"orð": "stremba",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "stremb",
+			"samsetning": "stofn",
+			"kennistrengur": "lo-strembinn"
+		},
+		{
+			"beygingar": ["germynd-persónuleg", "miðmynd"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "stremba",
+		"sagnbót": "strembað",
+		"boðháttur": {
+			"stýfður": "stremba",
+			"et": "strembaðu",
+			"ft": "strembið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["stremba", "strembar", "strembar"],
+					"ft": ["strembum", "strembið", "stremba"]
+				},
+				"þátíð": {
+					"et": ["strembaði", "strembaðir", "strembaði"],
+					"ft": ["strembuðum", "strembuðuð", "strembuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["strembi", "strembir", "strembi"],
+					"ft": ["strembum", "strembið", "strembi"]
+				},
+				"þátíð": {
+					"et": ["strembaði", "strembaðir", "strembaði"],
+					"ft": ["strembuðum", "strembuðuð", "strembuðu"]
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "strembast",
+		"sagnbót": "strembast",
+		"boðháttur": {
+			"et": "strembastu",
+			"ft": "strembist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["strembast", "strembast", "strembast"],
+					"ft": ["strembumst", "strembist", "strembast"]
+				},
+				"þátíð": {
+					"et": ["strembaðist", "strembaðist", "strembaðist"],
+					"ft": ["strembuðumst", "strembuðust", "strembuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["strembist", "strembist", "strembist"],
+					"ft": ["strembumst", "strembist", "strembist"]
+				},
+				"þátíð": {
+					"et": ["strembaðist", "strembaðist", "strembaðist"],
+					"ft": ["strembuðumst", "strembuðust", "strembuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "strembastu"
+				},
+				"þátíð": {
+					"et": "strembaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "strembistu"
+				},
+				"þátíð": {
+					"et": "strembaðistu"
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-stremba",
+	"hash": "f61b6df518537b8e53722d209dd770a6742eb1830573ebc59e82e25160f46351"
+}

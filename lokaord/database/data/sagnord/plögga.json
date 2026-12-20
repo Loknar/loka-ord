@@ -1,0 +1,87 @@
+{
+	"orð": "plögga",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "plögg",
+			"samsetning": "stofn",
+			"kennistrengur": "no-plögg-hk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "plögga",
+		"sagnbót": "plöggað",
+		"boðháttur": {
+			"stýfður": "plögga",
+			"et": "plöggaðu",
+			"ft": "plöggið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["plögga", "plöggar", "plöggar"],
+					"ft": ["plöggum", "plöggið", "plögga"]
+				},
+				"þátíð": {
+					"et": ["plöggaði", "plöggaðir", "plöggaði"],
+					"ft": ["plögguðum", "plögguðuð", "plögguðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["plöggi", "plöggir", "plöggi"],
+					"ft": ["plöggum", "plöggið", "plöggi"]
+				},
+				"þátíð": {
+					"et": ["plöggaði", "plöggaðir", "plöggaði"],
+					"ft": ["plögguðum", "plögguðuð", "plögguðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "plöggarðu",
+					"ft": "plöggiði"
+				},
+				"þátíð": {
+					"et": "plöggaðirðu",
+					"ft": "plögguðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "plöggirðu",
+					"ft": "plöggiði"
+				},
+				"þátíð": {
+					"et": "plöggaðirðu",
+					"ft": "plögguðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "plöggandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["plöggaður", "plöggaðan", "plögguðum", "plöggaðs"],
+					"kvk": ["plögguð", "plöggaða", "plöggaðri", "plöggaðrar"],
+					"hk": ["plöggað", "plöggað", "plögguðu", "plöggaðs"]
+				},
+				"ft": {
+					"kk": ["plöggaðir", "plöggaða", "plögguðum", "plöggaðra"],
+					"kvk": ["plöggaðar", "plöggaðar", "plögguðum", "plöggaðra"],
+					"hk": ["plögguð", "plögguð", "plögguðum", "plöggaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-plögga",
+	"hash": "1b6406c679057595eae4a0384a60aec6b1f7d57b4d3bf996ac5ea6e6a6e390f1"
+}
