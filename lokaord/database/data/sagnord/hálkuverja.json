@@ -1,0 +1,99 @@
+{
+	"orð": "hálkuverja",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "hálku",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-hálka-kvk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur"],
+			"kennistrengur": "so-verja"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "hálkuverja",
+		"sagnbót": "hálkuvarið",
+		"boðháttur": {
+			"stýfður": "hálkuver",
+			"et": "hálkuverðu",
+			"ft": "hálkuverjið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["hálkuver", "hálkuverð", "hálkuver"],
+					"ft": ["hálkuverjum", "hálkuverjið", "hálkuverja"]
+				},
+				"þátíð": {
+					"et": ["hálkuvarði", "hálkuvarðir", "hálkuvarði"],
+					"ft": ["hálkuvörðum", "hálkuvörðuð", "hálkuvörðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["hálkuverji", "hálkuverjir", "hálkuverji"],
+					"ft": ["hálkuverjum", "hálkuverjið", "hálkuverji"]
+				},
+				"þátíð": {
+					"et": ["hálkuverði", "hálkuverðir", "hálkuverði"],
+					"ft": ["hálkuverðum", "hálkuverðuð", "hálkuverðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "hálkuverðu",
+					"ft": "hálkuverjiði"
+				},
+				"þátíð": {
+					"et": "hálkuvarðirðu",
+					"ft": "hálkuvörðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "hálkuverjirðu",
+					"ft": "hálkuverjiði"
+				},
+				"þátíð": {
+					"et": "hálkuverðirðu",
+					"ft": "hálkuverðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "hálkuverjandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["hálkuvarinn", "hálkuvarinn", "hálkuvörðum", "hálkuvarins"],
+					"kvk": ["hálkuvarin", "hálkuvarða", "hálkuvarinni", "hálkuvarinnar"],
+					"hk": ["hálkuvarið", "hálkuvarið", "hálkuvörðu", "hálkuvarins"]
+				},
+				"ft": {
+					"kk": ["hálkuvarnir", "hálkuvarða", "hálkuvörðum", "hálkuvarinna"],
+					"kvk": ["hálkuvarðar", "hálkuvarðar", "hálkuvörðum", "hálkuvarinna"],
+					"hk": ["hálkuvarin", "hálkuvarin", "hálkuvörðum", "hálkuvarinna"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["hálkuvarði", "hálkuvarða", "hálkuvarða", "hálkuvarða"],
+					"kvk": ["hálkuvarða", "hálkuvörðu", "hálkuvörðu", "hálkuvörðu"],
+					"hk": ["hálkuvarða", "hálkuvarða", "hálkuvarða", "hálkuvarða"]
+				},
+				"ft": {
+					"kk": ["hálkuvörðu", "hálkuvörðu", "hálkuvörðu", "hálkuvörðu"],
+					"kvk": ["hálkuvörðu", "hálkuvörðu", "hálkuvörðu", "hálkuvörðu"],
+					"hk": ["hálkuvörðu", "hálkuvörðu", "hálkuvörðu", "hálkuvörðu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-hálkuverja",
+	"hash": "9908265c9003a0f47d066868cfdc83cbf67cd22afc911c09feb85402b9256254"
+}

@@ -1,0 +1,27 @@
+{
+	"orð": "heildaraflþörf",
+	"flokkur": "nafnorð",
+	"kyn": "kvk",
+	"samsett": [
+		{
+			"mynd": "heildar",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-heild-kvk"
+		},
+		{
+			"mynd": "afl",
+			"samsetning": "stofn",
+			"kennistrengur": "no-afl-hk"
+		},
+		{
+			"beygingar": ["et"],
+			"kennistrengur": "no-þörf-kvk"
+		}
+	],
+	"et": {
+		"ág": ["heildaraflþörf", "heildaraflþörf", "heildaraflþörf", "heildaraflþarfar"],
+		"mg": ["heildaraflþörfin", "heildaraflþörfina", "heildaraflþörfinni", "heildaraflþarfarinnar"]
+	},
+	"kennistrengur": "no-heildaraflþörf-kvk",
+	"hash": "433a1fdd74ae0dc55e3a1110ffbb66cb218cb042ed4551a8893f9ae3752c779f"
+}
