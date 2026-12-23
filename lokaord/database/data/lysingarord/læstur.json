@@ -1,6 +1,16 @@
 {
 	"orð": "læstur",
 	"flokkur": "lýsingarorð",
+	"samsett": [
+		{
+			"mynd": "læs",
+			"samsetning": "stofn",
+			"kennistrengur": "so-læsa"
+		},
+		{
+			"kennistrengur": "lo-tur-ó"
+		}
+	],
 	"frumstig": {
 		"sb": {
 			"et": {
@@ -68,5 +78,5 @@
 		}
 	},
 	"kennistrengur": "lo-læstur",
-	"hash": "4805bf9e586df99a8b29eb52dc51078f8161129a062f4ca980d41870ceb07264"
+	"hash": "2cff836408f2fcdc64061e9cacd1533873df8732fb3b53f740fc6271b993c55a"
 }
