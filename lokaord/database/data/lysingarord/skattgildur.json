@@ -1,0 +1,43 @@
+{
+	"orð": "skattgildur",
+	"flokkur": "lýsingarorð",
+	"samsett": [
+		{
+			"mynd": "skatt",
+			"samsetning": "stofn",
+			"kennistrengur": "no-skattur-kk"
+		},
+		{
+			"beygingar": ["frumstig"],
+			"kennistrengur": "lo-gildur"
+		}
+	],
+	"frumstig": {
+		"sb": {
+			"et": {
+				"kk": ["skattgildur", "skattgildan", "skattgildum", "skattgilds"],
+				"kvk": ["skattgild", "skattgilda", "skattgildri", "skattgildrar"],
+				"hk": ["skattgilt", "skattgilt", "skattgildu", "skattgilds"]
+			},
+			"ft": {
+				"kk": ["skattgildir", "skattgilda", "skattgildum", "skattgildra"],
+				"kvk": ["skattgildar", "skattgildar", "skattgildum", "skattgildra"],
+				"hk": ["skattgild", "skattgild", "skattgildum", "skattgildra"]
+			}
+		},
+		"vb": {
+			"et": {
+				"kk": ["skattgildi", "skattgilda", "skattgilda", "skattgilda"],
+				"kvk": ["skattgilda", "skattgildu", "skattgildu", "skattgildu"],
+				"hk": ["skattgilda", "skattgilda", "skattgilda", "skattgilda"]
+			},
+			"ft": {
+				"kk": ["skattgildu", "skattgildu", "skattgildu", "skattgildu"],
+				"kvk": ["skattgildu", "skattgildu", "skattgildu", "skattgildu"],
+				"hk": ["skattgildu", "skattgildu", "skattgildu", "skattgildu"]
+			}
+		}
+	},
+	"kennistrengur": "lo-skattgildur",
+	"hash": "65e1fcf7af9422936a1bcb1966d2d53cc8d20313931f24bdbe38b72f5447a773"
+}

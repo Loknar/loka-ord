@@ -1,0 +1,88 @@
+{
+	"orð": "kirfa",
+	"flokkur": "sagnorð",
+	"germynd": {
+		"nafnháttur": "kirfa",
+		"sagnbót": "kirft",
+		"boðháttur": {
+			"stýfður": "kirf",
+			"et": "kirfðu",
+			"ft": "kirfið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["kirfi", "kirfir", "kirfir"],
+					"ft": ["kirfum", "kirfið", "kirfa"]
+				},
+				"þátíð": {
+					"et": ["kirfði", "kirfðir", "kirfði"],
+					"ft": ["kirfðum", "kirfðuð", "kirfðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["kirfi", "kirfir", "kirfi"],
+					"ft": ["kirfum", "kirfið", "kirfi"]
+				},
+				"þátíð": {
+					"et": ["kirfði", "kirfðir", "kirfði"],
+					"ft": ["kirfðum", "kirfðuð", "kirfðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "kirfirðu",
+					"ft": "kirfiði"
+				},
+				"þátíð": {
+					"et": "kirfðirðu",
+					"ft": "kirfðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "kirfirðu",
+					"ft": "kirfiði"
+				},
+				"þátíð": {
+					"et": "kirfðirðu",
+					"ft": "kirfðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "kirfandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["kirfður", "kirfðan", "kirfðum", "kirfðs"],
+					"kvk": ["kirfð", "kirfða", "kirfðri", "kirfðrar"],
+					"hk": ["kirft", "kirft", "kirfðu", "kirfðs"]
+				},
+				"ft": {
+					"kk": ["kirfðir", "kirfða", "kirfðum", "kirfðra"],
+					"kvk": ["kirfðar", "kirfðar", "kirfðum", "kirfðra"],
+					"hk": ["kirfð", "kirfð", "kirfðum", "kirfðra"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["kirfði", "kirfða", "kirfða", "kirfða"],
+					"kvk": ["kirfða", "kirfðu", "kirfðu", "kirfðu"],
+					"hk": ["kirfða", "kirfða", "kirfða", "kirfða"]
+				},
+				"ft": {
+					"kk": ["kirfðu", "kirfðu", "kirfðu", "kirfðu"],
+					"kvk": ["kirfðu", "kirfðu", "kirfðu", "kirfðu"],
+					"hk": ["kirfðu", "kirfðu", "kirfðu", "kirfðu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-kirfa",
+	"hash": "bee604a2d48e832d592302996ce9612230ebf790a0cf8c06af462e0bef2afee0"
+}
