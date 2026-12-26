@@ -1,0 +1,121 @@
+{
+	"orð": "vinka",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "vink",
+			"samsetning": "stofn",
+			"kennistrengur": "no-vink-hk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-nútíðar"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "vinka",
+		"sagnbót": "vinkað",
+		"boðháttur": {
+			"stýfður": "vinka",
+			"et": "vinkaðu",
+			"ft": "vinkið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["vinka", "vinkar", "vinkar"],
+					"ft": ["vinkum", "vinkið", "vinka"]
+				},
+				"þátíð": {
+					"et": ["vinkaði", "vinkaðir", "vinkaði"],
+					"ft": ["vinkuðum", "vinkuðuð", "vinkuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["vinki", "vinkir", "vinki"],
+					"ft": ["vinkum", "vinkið", "vinki"]
+				},
+				"þátíð": {
+					"et": ["vinkaði", "vinkaðir", "vinkaði"],
+					"ft": ["vinkuðum", "vinkuðuð", "vinkuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "vinkarðu",
+					"ft": "vinkiði"
+				},
+				"þátíð": {
+					"et": "vinkaðirðu",
+					"ft": "vinkuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "vinkirðu",
+					"ft": "vinkiði"
+				},
+				"þátíð": {
+					"et": "vinkaðirðu",
+					"ft": "vinkuðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "vinkast",
+		"sagnbót": "vinkast",
+		"boðháttur": {
+			"et": "vinkastu",
+			"ft": "vinkist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["vinkast", "vinkast", "vinkast"],
+					"ft": ["vinkumst", "vinkist", "vinkast"]
+				},
+				"þátíð": {
+					"et": ["vinkaðist", "vinkaðist", "vinkaðist"],
+					"ft": ["vinkuðumst", "vinkuðust", "vinkuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["vinkist", "vinkist", "vinkist"],
+					"ft": ["vinkumst", "vinkist", "vinkist"]
+				},
+				"þátíð": {
+					"et": ["vinkaðist", "vinkaðist", "vinkaðist"],
+					"ft": ["vinkuðumst", "vinkuðust", "vinkuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "vinkastu"
+				},
+				"þátíð": {
+					"et": "vinkaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "vinkistu"
+				},
+				"þátíð": {
+					"et": "vinkaðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "vinkandi"
+	},
+	"kennistrengur": "so-vinka",
+	"hash": "08119ad69ff6852a508f471844cf448445b8deff36587e41bb283f56e40bebc0"
+}
