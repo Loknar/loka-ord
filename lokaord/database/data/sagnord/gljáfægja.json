@@ -1,0 +1,122 @@
+{
+	"orð": "gljáfægja",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "gljá",
+			"samsetning": "stofn",
+			"kennistrengur": "no-gljá-kvk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur"],
+			"kennistrengur": "so-fægja"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "gljáfægja",
+		"sagnbót": "gljáfægt",
+		"boðháttur": {
+			"stýfður": "gljáfæg",
+			"et": "gljáfægðu",
+			"ft": "gljáfægið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["gljáfægi", "gljáfægir", "gljáfægir"],
+					"ft": ["gljáfægjum", "gljáfægið", "gljáfægja"]
+				},
+				"þátíð": {
+					"et": ["gljáfægði", "gljáfægðir", "gljáfægði"],
+					"ft": ["gljáfægðum", "gljáfægðuð", "gljáfægðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["gljáfægi", "gljáfægir", "gljáfægi"],
+					"ft": ["gljáfægjum", "gljáfægið", "gljáfægi"]
+				},
+				"þátíð": {
+					"et": ["gljáfægði", "gljáfægðir", "gljáfægði"],
+					"ft": ["gljáfægðum", "gljáfægðuð", "gljáfægðu"]
+				}
+			}
+		},
+		"ópersónuleg": {
+			"frumlag": "þágufałl",
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["gljáfægir", "gljáfægir", "gljáfægir"],
+					"ft": ["gljáfægir", "gljáfægir", "gljáfægir"]
+				},
+				"þátíð": {
+					"et": ["gljáfægði", "gljáfægði", "gljáfægði"],
+					"ft": ["gljáfægði", "gljáfægði", "gljáfægði"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["gljáfægi", "gljáfægi", "gljáfægi"],
+					"ft": ["gljáfægi", "gljáfægi", "gljáfægi"]
+				},
+				"þátíð": {
+					"et": ["gljáfægði", "gljáfægði", "gljáfægði"],
+					"ft": ["gljáfægði", "gljáfægði", "gljáfægði"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "gljáfægirðu",
+					"ft": "gljáfægiði"
+				},
+				"þátíð": {
+					"et": "gljáfægðirðu",
+					"ft": "gljáfægðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "gljáfægirðu",
+					"ft": "gljáfægiði"
+				},
+				"þátíð": {
+					"et": "gljáfægðirðu",
+					"ft": "gljáfægðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "gljáfægjandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["gljáfægður", "gljáfægðan", "gljáfægðum", "gljáfægðs"],
+					"kvk": ["gljáfægð", "gljáfægða", "gljáfægðri", "gljáfægðrar"],
+					"hk": ["gljáfægt", "gljáfægt", "gljáfægðu", "gljáfægðs"]
+				},
+				"ft": {
+					"kk": ["gljáfægðir", "gljáfægða", "gljáfægðum", "gljáfægðra"],
+					"kvk": ["gljáfægðar", "gljáfægðar", "gljáfægðum", "gljáfægðra"],
+					"hk": ["gljáfægð", "gljáfægð", "gljáfægðum", "gljáfægðra"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["gljáfægði", "gljáfægða", "gljáfægða", "gljáfægða"],
+					"kvk": ["gljáfægða", "gljáfægðu", "gljáfægðu", "gljáfægðu"],
+					"hk": ["gljáfægða", "gljáfægða", "gljáfægða", "gljáfægða"]
+				},
+				"ft": {
+					"kk": ["gljáfægðu", "gljáfægðu", "gljáfægðu", "gljáfægðu"],
+					"kvk": ["gljáfægðu", "gljáfægðu", "gljáfægðu", "gljáfægðu"],
+					"hk": ["gljáfægðu", "gljáfægðu", "gljáfægðu", "gljáfægðu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-gljáfægja",
+	"hash": "09e182e8231ddb053f210914a17022a7547a9d388b9122d064f8fbee0cce2afb"
+}

@@ -8,7 +8,6 @@
 			"kennistrengur": "smáo.ao-fer-ó"
 		},
 		{
-			"beygingar": ["frumstig"],
 			"kennistrengur": "lo-kantaður"
 		}
 	],
@@ -38,6 +37,46 @@
 			}
 		}
 	},
+	"miðstig": {
+		"vb": {
+			"et": {
+				"kk": ["ferkantaðri", "ferkantaðri", "ferkantaðri", "ferkantaðri"],
+				"kvk": ["ferkantaðri", "ferkantaðri", "ferkantaðri", "ferkantaðri"],
+				"hk": ["ferkantaðra", "ferkantaðra", "ferkantaðra", "ferkantaðra"]
+			},
+			"ft": {
+				"kk": ["ferkantaðri", "ferkantaðri", "ferkantaðri", "ferkantaðri"],
+				"kvk": ["ferkantaðri", "ferkantaðri", "ferkantaðri", "ferkantaðri"],
+				"hk": ["ferkantaðri", "ferkantaðri", "ferkantaðri", "ferkantaðri"]
+			}
+		}
+	},
+	"efstastig": {
+		"sb": {
+			"et": {
+				"kk": ["ferkantaðastur", "ferkantaðastan", "ferköntuðustum", "ferkantaðasts"],
+				"kvk": ["ferköntuðust", "ferkantaðasta", "ferkantaðastri", "ferkantaðastrar"],
+				"hk": ["ferkantaðast", "ferkantaðast", "ferköntuðustu", "ferkantaðasts"]
+			},
+			"ft": {
+				"kk": ["ferkantaðastir", "ferkantaðasta", "ferköntuðustum", "ferkantaðastra"],
+				"kvk": ["ferkantaðastar", "ferkantaðastar", "ferköntuðustum", "ferkantaðastra"],
+				"hk": ["ferköntuðust", "ferköntuðust", "ferköntuðustum", "ferkantaðastra"]
+			}
+		},
+		"vb": {
+			"et": {
+				"kk": ["ferkantaðasti", "ferkantaðasta", "ferkantaðasta", "ferkantaðasta"],
+				"kvk": ["ferkantaðasta", "ferköntuðustu", "ferköntuðustu", "ferköntuðustu"],
+				"hk": ["ferkantaðasta", "ferkantaðasta", "ferkantaðasta", "ferkantaðasta"]
+			},
+			"ft": {
+				"kk": ["ferköntuðustu", "ferköntuðustu", "ferköntuðustu", "ferköntuðustu"],
+				"kvk": ["ferköntuðustu", "ferköntuðustu", "ferköntuðustu", "ferköntuðustu"],
+				"hk": ["ferköntuðustu", "ferköntuðustu", "ferköntuðustu", "ferköntuðustu"]
+			}
+		}
+	},
 	"kennistrengur": "lo-ferkantaður",
-	"hash": "29d33bdd7e6417d8c4a0d0d1fad8d8d5f2eefbbcd76ab758ab0d4379a73a22d8"
+	"hash": "9be89405cb46609be73d4d842778fa779a435155b557183e966b6612af3d39ef"
 }

@@ -1,0 +1,27 @@
+{
+	"orð": "fótaferðatími",
+	"flokkur": "nafnorð",
+	"kyn": "kk",
+	"samsett": [
+		{
+			"mynd": "fóta",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-fótur-kk"
+		},
+		{
+			"mynd": "ferða",
+			"samsetning": "eignarfalls",
+			"kennistrengur": "no-ferð-kvk"
+		},
+		{
+			"beygingar": ["et"],
+			"kennistrengur": "no-tími-kk"
+		}
+	],
+	"et": {
+		"ág": ["fótaferðatími", "fótaferðatíma", "fótaferðatíma", "fótaferðatíma"],
+		"mg": ["fótaferðatíminn", "fótaferðatímann", "fótaferðatímanum", "fótaferðatímans"]
+	},
+	"kennistrengur": "no-fótaferðatími-kk",
+	"hash": "2387f0183b12fa3592fbd4c5e10560f036072cd469767ac8b9d34fbb68a1658b"
+}
