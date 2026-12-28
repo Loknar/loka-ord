@@ -1169,7 +1169,7 @@ def check_if_string_is_number(mystr: str) -> bool:
 		# example: 1.000.000.000
 		return True
 	try:
-		float(mystr.replace(',', '.', 1))
+		float(mystr.replace('−', '-', 1).replace(',', '.', 1))
 		return True
 	except ValueError:
 		pass
