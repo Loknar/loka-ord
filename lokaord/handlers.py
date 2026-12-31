@@ -4289,6 +4289,8 @@ def delete_skammstofun_from_db(isl_skammst: isl.Skammstofun):
 	mynd_entries = db.Session.query(isl.SkammstofunMynd).filter_by(
 		fk_Skammstofun_id=isl_skammst.Skammstofun_id
 	).all()
+	for frasi_entry in frasi_entries:
+		db.Session.delete(frasi_entry)
 	for mynd_entry in mynd_entries:
 		db.Session.delete(mynd_entry)
 	db.Session.delete(isl_skammst)
