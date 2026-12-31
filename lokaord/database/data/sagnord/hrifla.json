@@ -1,0 +1,87 @@
+{
+	"orð": "hrifla",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "hrifl",
+			"samsetning": "stofn",
+			"kennistrengur": "no-hrifl-hk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "hrifla",
+		"sagnbót": "hriflað",
+		"boðháttur": {
+			"stýfður": "hrifla",
+			"et": "hriflaðu",
+			"ft": "hriflið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["hrifla", "hriflar", "hriflar"],
+					"ft": ["hriflum", "hriflið", "hrifla"]
+				},
+				"þátíð": {
+					"et": ["hriflaði", "hriflaðir", "hriflaði"],
+					"ft": ["hrifluðum", "hrifluðuð", "hrifluðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["hrifli", "hriflir", "hrifli"],
+					"ft": ["hriflum", "hriflið", "hrifli"]
+				},
+				"þátíð": {
+					"et": ["hriflaði", "hriflaðir", "hriflaði"],
+					"ft": ["hrifluðum", "hrifluðuð", "hrifluðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "hriflarðu",
+					"ft": "hrifliði"
+				},
+				"þátíð": {
+					"et": "hriflaðirðu",
+					"ft": "hrifluðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "hriflirðu",
+					"ft": "hrifliði"
+				},
+				"þátíð": {
+					"et": "hriflaðirðu",
+					"ft": "hrifluðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "hriflandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["hriflaður", "hriflaðan", "hrifluðum", "hriflaðs"],
+					"kvk": ["hrifluð", "hriflaða", "hriflaðri", "hriflaðrar"],
+					"hk": ["hriflað", "hriflað", "hrifluðu", "hriflaðs"]
+				},
+				"ft": {
+					"kk": ["hriflaðir", "hriflaða", "hrifluðum", "hriflaðra"],
+					"kvk": ["hriflaðar", "hriflaðar", "hrifluðum", "hriflaðra"],
+					"hk": ["hrifluð", "hrifluð", "hrifluðum", "hriflaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-hrifla",
+	"hash": "c88d6e2a6eb100c29c49b02bd7b3441f8b8ec17f5c794c251e47872c72af6514"
+}

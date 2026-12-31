@@ -1,0 +1,135 @@
+{
+	"orð": "rissa",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "riss",
+			"samsetning": "stofn",
+			"kennistrengur": "no-riss-hk"
+		},
+		{
+			"beygingar": ["germynd", "miðmynd", "lýsingarháttur-nútíðar", "lýsingarháttur-þátíðar-sb"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "rissa",
+		"sagnbót": "rissað",
+		"boðháttur": {
+			"stýfður": "rissa",
+			"et": "rissaðu",
+			"ft": "rissið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["rissa", "rissar", "rissar"],
+					"ft": ["rissum", "rissið", "rissa"]
+				},
+				"þátíð": {
+					"et": ["rissaði", "rissaðir", "rissaði"],
+					"ft": ["rissuðum", "rissuðuð", "rissuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["rissi", "rissir", "rissi"],
+					"ft": ["rissum", "rissið", "rissi"]
+				},
+				"þátíð": {
+					"et": ["rissaði", "rissaðir", "rissaði"],
+					"ft": ["rissuðum", "rissuðuð", "rissuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "rissarðu",
+					"ft": "rissiði"
+				},
+				"þátíð": {
+					"et": "rissaðirðu",
+					"ft": "rissuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "rissirðu",
+					"ft": "rissiði"
+				},
+				"þátíð": {
+					"et": "rissaðirðu",
+					"ft": "rissuðuði"
+				}
+			}
+		}
+	},
+	"miðmynd": {
+		"nafnháttur": "rissast",
+		"sagnbót": "rissast",
+		"boðháttur": {
+			"et": "rissastu",
+			"ft": "rissist"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["rissast", "rissast", "rissast"],
+					"ft": ["rissumst", "rissist", "rissast"]
+				},
+				"þátíð": {
+					"et": ["rissaðist", "rissaðist", "rissaðist"],
+					"ft": ["rissuðumst", "rissuðust", "rissuðust"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["rissist", "rissist", "rissist"],
+					"ft": ["rissumst", "rissist", "rissist"]
+				},
+				"þátíð": {
+					"et": ["rissaðist", "rissaðist", "rissaðist"],
+					"ft": ["rissuðumst", "rissuðust", "rissuðust"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "rissastu"
+				},
+				"þátíð": {
+					"et": "rissaðistu"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "rissistu"
+				},
+				"þátíð": {
+					"et": "rissaðistu"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "rissandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["rissaður", "rissaðan", "rissuðum", "rissaðs"],
+					"kvk": ["rissuð", "rissaða", "rissaðri", "rissaðrar"],
+					"hk": ["rissað", "rissað", "rissuðu", "rissaðs"]
+				},
+				"ft": {
+					"kk": ["rissaðir", "rissaða", "rissuðum", "rissaðra"],
+					"kvk": ["rissaðar", "rissaðar", "rissuðum", "rissaðra"],
+					"hk": ["rissuð", "rissuð", "rissuðum", "rissaðra"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-rissa",
+	"hash": "ec4c9032cae726e042b3ce56843302ed6cc9d5f2b51c40ed2b83498a82ca35b5"
+}

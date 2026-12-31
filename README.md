@@ -8,14 +8,14 @@ Gagnasafnið telur eftirfarandi fjölda orða:
 
 |   | kk | kvk | hk | kjarna orð | kk | kvk | hk | samsett orð | Alls |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Nafnorð**     | 2180 | 1948 | 2034 | 6162 | 21860 | 28134 | 27457 | 77451 | **83613** |
-| **Sagnorð**     |   |   |   | 1480 |   |   |   | 2587 | **4067** |
-| **Lýsingarorð** | **( ó.l.** | 46 **)**`*` |   | 840 | **( ó.l.** | 637 **)**`*` |   | 7719 | **8559** |
+| **Nafnorð**     | 2180 | 1948 | 2038 | 6166 | 21868 | 28143 | 27462 | 77473 | **83639** |
+| **Sagnorð**     |   |   |   | 1480 |   |   |   | 2591 | **4071** |
+| **Lýsingarorð** | **( ó.l.** | 46 **)**`*` |   | 840 | **( ó.l.** | 637 **)**`*` |   | 7720 | **8560** |
 | **Töluorð**     |   |   |   | 25 |   |   |   | 102 | **127** |
 | **Greinir**     |   |   |   | 1 |   |   |   | 0 | **1** |
 | **Fornöfn**     |   |   |   | 40 |   |   |   | 23 | **63** |
 | **Smáorð**      |   |   |   | 363 |   |   |   | 806 | **1169** |
-| **Alls** |   |   |   | **8911** |   |   |   | **88688** | **97599** |
+| **Alls** |   |   |   | **8915** |   |   |   | **88715** | **97630** |
 
 | Sérnöfn | kk | kvk | hk | kjarna orð | kk | kvk | hk | samsett orð | Alls |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -26,10 +26,10 @@ Gagnasafnið telur eftirfarandi fjölda orða:
 | Örnefni   | 43 | 206 | 1442 | 1691 | 6085 | 4465 | 4574 | 15124 | **16815** |
 | **Alls**  |   |   |   | **8716** |   |   |   | **33942** | **42658** |
 
-**Samtals:** 140.257 orð.  
-Orðmyndir: 1.346.822
+**Samtals:** 140.288 orð.  
+Orðmyndir: 1.347.167
 
-1.318 skammstafanir.
+1.319 skammstafanir.
 
 `*` *Tölur innan sviga í línu lýsingarorða tákna fjölda óbeygjanlegra lýsingarorða (ó.l.) og eru innifaldar í viðkomandi heildartölum.*
 
