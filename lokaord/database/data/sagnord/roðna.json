@@ -1,0 +1,99 @@
+{
+	"orð": "roðna",
+	"flokkur": "sagnorð",
+	"samsett": [
+		{
+			"mynd": "roðn",
+			"samsetning": "bandstafs",
+			"kennistrengur": "no-roði-kk"
+		},
+		{
+			"beygingar": ["germynd", "lýsingarháttur"],
+			"kennistrengur": "so-a-ó"
+		}
+	],
+	"germynd": {
+		"nafnháttur": "roðna",
+		"sagnbót": "roðnað",
+		"boðháttur": {
+			"stýfður": "roðna",
+			"et": "roðnaðu",
+			"ft": "roðnið"
+		},
+		"persónuleg": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": ["roðna", "roðnar", "roðnar"],
+					"ft": ["roðnum", "roðnið", "roðna"]
+				},
+				"þátíð": {
+					"et": ["roðnaði", "roðnaðir", "roðnaði"],
+					"ft": ["roðnuðum", "roðnuðuð", "roðnuðu"]
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": ["roðni", "roðnir", "roðni"],
+					"ft": ["roðnum", "roðnið", "roðni"]
+				},
+				"þátíð": {
+					"et": ["roðnaði", "roðnaðir", "roðnaði"],
+					"ft": ["roðnuðum", "roðnuðuð", "roðnuðu"]
+				}
+			}
+		},
+		"spurnarmyndir": {
+			"framsöguháttur": {
+				"nútíð": {
+					"et": "roðnarðu",
+					"ft": "roðniði"
+				},
+				"þátíð": {
+					"et": "roðnaðirðu",
+					"ft": "roðnuðuði"
+				}
+			},
+			"viðtengingarháttur": {
+				"nútíð": {
+					"et": "roðnirðu",
+					"ft": "roðniði"
+				},
+				"þátíð": {
+					"et": "roðnaðirðu",
+					"ft": "roðnuðuði"
+				}
+			}
+		}
+	},
+	"lýsingarháttur": {
+		"nútíðar": "roðnandi",
+		"þátíðar": {
+			"sb": {
+				"et": {
+					"kk": ["roðnaður", "roðnaðan", "roðnuðum", "roðnaðs"],
+					"kvk": ["roðnuð", "roðnaða", "roðnaðri", "roðnaðrar"],
+					"hk": ["roðnað", "roðnað", "roðnuðu", "roðnaðs"]
+				},
+				"ft": {
+					"kk": ["roðnaðir", "roðnaða", "roðnuðum", "roðnaðra"],
+					"kvk": ["roðnaðar", "roðnaðar", "roðnuðum", "roðnaðra"],
+					"hk": ["roðnuð", "roðnuð", "roðnuðum", "roðnaðra"]
+				}
+			},
+			"vb": {
+				"et": {
+					"kk": ["roðnaði", "roðnaða", "roðnaða", "roðnaða"],
+					"kvk": ["roðnaða", "roðnuðu", "roðnuðu", "roðnuðu"],
+					"hk": ["roðnaða", "roðnaða", "roðnaða", "roðnaða"]
+				},
+				"ft": {
+					"kk": ["roðnuðu", "roðnuðu", "roðnuðu", "roðnuðu"],
+					"kvk": ["roðnuðu", "roðnuðu", "roðnuðu", "roðnuðu"],
+					"hk": ["roðnuðu", "roðnuðu", "roðnuðu", "roðnuðu"]
+				}
+			}
+		}
+	},
+	"kennistrengur": "so-roðna",
+	"hash": "e482d783c4d5dca1c1ac5682c59edd0174b05ea302436d61e63f35e905e964d5"
+}
