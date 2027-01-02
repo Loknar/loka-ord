@@ -1,28 +1,15 @@
 {
 	"default": {
 		"name": "lokaord",
-		"filename": "db_2026-12-01T19:39:04"
+		"filename": "db_2027-01-02T00:11:12"
 	},
 	"handling": {
-		"db_2026-12-01T19:39:04": {
-			"commit_id": "fc78acc43ef9e62fb59d825905ebb2e8242aeac9",
-			"src": "https://github.com/Loknar/loka-ord/releases/download/db_2026-12-01/db_2026-12-01T19.39.04.zip",
-			"files_import": [
-				"skammstafanir/SÍM-_samtök_.json",
-				"sernofn/ornefni/Hvalstöðin-kvk.json",
-				"sernofn/ornefni/Hrafnabjargaland-hk.json",
-				"sernofn/mannanofn/islensk-kvenmannsnofn/eigin/Yrma.json",
-				"sernofn/mannanofn/islensk-karlmannsnofn/eigin/Stáli.json"
-			],
-			"ord_delete": [
-				"sérn.ön-Hvalstöðin-kvk",
-				"sérn.ön-Hrafnabjargarland-hk",
-				"sérn.gn-Yrma-kvk",
-				"sérn.gn-Stáli-kk"
-			],
-			"skammst_delete": [
-				"skammst-SÍM"
-			]
+		"db_2027-01-02T00:11:12": {
+			"commit_id": "a10bd2c889eb23266956482cebc39c19f7c7d373",
+			"src": "https://github.com/Loknar/loka-ord/releases/download/db_2027-01-02/db_2027-01-02T00.11.12.zip",
+			"files_import": [],
+			"ord_delete": [],
+			"skammst_delete": []
 		}
 	}
 }
